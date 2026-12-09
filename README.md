@@ -11,7 +11,7 @@ The supplied Guildcraft banner artwork replaces the text wordmark. Korean pages 
 1. Create a GitHub repository (for example `guildcraft-manual`).
 2. Upload the contents of this folder to the root of the `main` branch, preserving the `assets/` folder. `index.html` must be at the root.
 3. In the repository, open **Settings → Pages**. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-4. GitHub displays the published URL once deployment finishes. The four main sections are `#world`, `#races`, `#classes`, and `#art`. World subchapters use `#history`, `#realms`, `#guild`, and `#expeditions`. Chapter URLs use hashes, e.g. `#races`, so they work on project Pages without rewrite rules.
+4. GitHub displays the published URL once deployment finishes. The five main sections are `#world`, `#factions`, `#races`, `#classes`, and `#art`. World subchapters use `#history`, `#realms`, `#guild`, and `#expeditions`. Chapter URLs use hashes, e.g. `#races`, so they work on project Pages without rewrite rules.
 
 ## Local preview
 
@@ -41,3 +41,10 @@ The user's core story and game loop are retained. Proper names, dates, class abi
 - Removed secret history payload and optimized existing 36 illustrated icons as WebP. No original atlases or internal game-design files are included.
 - Replaced the previous realm-rendering error. Validated 22 localized page/filter renders using a JavaScript DOM stub; actual browser layout and Unity gameplay were not tested.
 - Mechanics are design descriptions, not confirmation of implementation in the current game.
+
+## v0.6
+- New bilingual Factions chapter: 17 factions across four categories, 36 recorded diplomatic pairs, 13 background traditions, and six reputation tiers (no numeric progression thresholds).
+- Retains five existing illustrated realm emblems; adds twelve original SVG heraldic UI symbols based on the faction design specifications. Click an emblem to enlarge it. These are not final painted game assets.
+- Faction category filters, old realm links, and a home-page faction preview. Legacy chapter URLs remain valid.
+- `factions.js` contains only player-facing localized summaries; no hidden lore, internal event payloads or reputation calculations. Mechanics describe intended design rather than verified gameplay.
+- To deploy, overwrite the existing site contents with this archive, including the new script and SVG files.
