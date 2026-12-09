@@ -2,6 +2,10 @@
 
 A bilingual, static companion site for Guildcraft. English is the first-visit default; Korean is available from the language dropdown. The selected language is stored locally. No backend, dependency installation, external fonts or CDN is required.
 
+## v0.3 update
+
+The supplied Guildcraft banner artwork replaces the text wordmark. Korean pages use a local sans-serif font stack (Pretendard, Noto Sans KR, Apple SD Gothic Neo, Malgun Gothic and fallbacks) with more generous line spacing. No font downloads are required.
+
 ## Publish on GitHub Pages
 
 1. Create a GitHub repository (for example `guildcraft-manual`).
