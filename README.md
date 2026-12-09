@@ -1,0 +1,25 @@
+# Guildcraft — The Field Manual
+
+A bilingual, static companion site for Guildcraft. English is the first-visit default; Korean is available from the language dropdown. The selected language is stored locally. No backend, dependency installation, external fonts or CDN is required.
+
+## Publish on GitHub Pages
+
+1. Create a GitHub repository (for example `guildcraft-manual`).
+2. Upload the contents of this folder to the root of the `main` branch, preserving the `assets/` folder. `index.html` must be at the root.
+3. In the repository, open **Settings → Pages**. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
+4. GitHub displays the published URL once deployment finishes. Chapter URLs use hashes, e.g. `#races`, so they work on project Pages without rewrite rules.
+
+## Local preview
+
+Open `index.html` in a browser, or run `python -m http.server 8000` from this folder and visit `http://localhost:8000`.
+
+## Editing and translations
+
+- `content.js`: chapter names, copy, lore, races, classes and artwork metadata. Most localized fields are `{en, ko}`; compact rows use English/Korean pairs. To add a third language, add its code and display name to `LANGUAGES`, then populate `EXTRA_TRANSLATIONS[code]` with English-source-to-translation mappings. This handles both compact pairs and inline headings. Localized objects can also receive a new locale key directly. Missing translations fall back to English. The dropdown is generated from `LANGUAGES`. Review chapter numbering, typography and direction for new locales.
+- `app.js`: chapter rendering, role filtering, language preference and gallery lightbox.
+- `style.css`: responsive manual-inspired visual styling, including Korean typography.
+- `assets/`: six supplied Guildcraft project images. Third-party reference images were deliberately excluded. Verify ownership and publication permissions before publishing.
+
+## Editorial notes
+
+The user's core story and game loop are retained. Proper names, dates, class abilities, relationship details and building candidates are provisional; this edition labels them as development material. The sealed history panel contains potential spoilers and should be reviewed before public release. The title has not been trademark-cleared. No claim is made that the site or the game is already published.
