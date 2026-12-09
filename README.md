@@ -48,3 +48,8 @@ The user's core story and game loop are retained. Proper names, dates, class abi
 - Faction category filters, old realm links, and a home-page faction preview. Legacy chapter URLs remain valid.
 - `factions.js` contains only player-facing localized summaries; no hidden lore, internal event payloads or reputation calculations. Mechanics describe intended design rather than verified gameplay.
 - To deploy, overwrite the existing site contents with this archive, including the new script and SVG files.
+
+## v0.7
+- The supplied official Blood & Banners logo replaces the header artwork; page titles and footer use the full game title.
+- World → Expeditions & Raids now opens with a bilingual, spoiler-free field guide to The Last Beacon: the outpost, commission, suggested party, exploration locations, threats and early equipment. The original expedition and raid guidance follows.
+- The internal dungeon design document, precise encounter layout, combat coefficients, implementation notes and story revelations are not included.

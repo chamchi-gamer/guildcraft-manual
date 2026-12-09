@@ -60,3 +60,32 @@ const GUILD={intro:L('When states ceased to defend their people, independent gui
 const EXP={intro:L('A guild sends a party of up to ten into branching expeditions. Along the way, encounters and resources shape the journey. At critical points, consecutive raid bosses test the party. A cleared raid opens the next session; a party wipe returns the player to the guild base, where recovered resources can support construction and operations.','길드는 최대 10명의 파티를 분기형 원정에 파견한다. 전투와 자원이 여정을 변화시키며 일정 지점에서는 연속 레이드 보스들이 파티를 시험한다. 레이드 클리어 후 다음 세션으로 진입하고 전멸하면 길드 거점으로 돌아와 수집한 자원으로 건설과 운영을 진행한다.'),steps:[['Prepare','준비','Recruit and specialize your company.','길드원을 모집하고 전문화를 선택한다.'],['Explore','탐험','Choose paths, encounter enemies and discover resources.','경로를 선택하고 적과 자원을 발견한다.'],['Raid','레이드','Face a sequence of bosses.','연속적인 보스전에 도전한다.'],['Rebuild','재건','Return after defeat and invest recovered resources.','패배 후 귀환하여 회수한 자원에 투자한다.']],regions:[['Abandoned Borderlands','버려진 국경지대','Fortresses abandoned by rival kingdoms.','대립하던 왕국들이 버린 요새.'],['Silent Woods','침묵의 숲','Corrupted sanctuaries and ancient guardians.','타락한 성소와 고대 수호자.'],['Forgotten Deep','잊혀진 심층왕국','Sealed halls beneath the mountains.','산맥 아래 봉쇄된 전당.'],['Grave of Crowns','왕관의 무덤','A fallen capital still ruled by its past.','과거가 여전히 지배하는 몰락한 수도.']]};
 const ART=[['raid.webp',L('Under the Crimson Sky','붉은 하늘 아래'),L('Key art · a company faces an otherworldly adversary.','키아트 · 이계의 적과 맞서는 모험가들.'),true],['banner.webp',L('The Worn Banner','낡은 깃발'),L('Wordmark and banner identity study.','워드마크와 깃발 디자인 연구.'),true],['concept-1.webp',L('Steel and Light','강철과 빛'),L('Warrior and priest · character concept.','전사와 사제 · 캐릭터 컨셉.'),false],['concept-2.webp',L('The Last Archer','최후의 궁수'),L('Ranged adventurer · character concept.','원거리 모험가 · 캐릭터 컨셉.'),false],['concept-3.webp',L('Strength of the Clans','부족의 힘'),L('Dwarf and orc fighters · character concept.','드워프와 오크 전사 · 캐릭터 컨셉.'),false],['concept-4.webp',L('Forbidden Arts','금지된 기술'),L('Magic and shadow · character concept.','마법과 그림자 · 캐릭터 컨셉.'),false]];
 const HEADINGS={realms:L('The old allegiances','옛 동맹 관계'),history:L('A chronicle of the Catastrophe','대재앙의 연대기'),races:L('Peoples beneath the banner','깃발 아래의 종족'),classes:L('Disciplines of war and wonder','전투와 기적의 기술'),guild:L('Raise a new banner','새로운 깃발을 세우다'),expeditions:L('Beyond the safety of the walls','성벽 너머의 여정'),art:L('Plates from the artist’s folio','화가의 기록에 담긴 도판')};
+
+// Public expedition guide; no hidden story outcomes or implementation data.
+const LAST_BEACON={
+  kicker:L('DUNGEON I · TIER I','첫 번째 던전 · 티어 1'),
+  title:L('The Last Beacon','꺼지지 않는 봉화'),
+  region:L('Abandoned Borderlands · Northern Outpost','버려진 국경지대 · 북쪽 초소'),
+  story:[L('The Catastrophe is not over. Once, a northern outpost marked the boundary between rival kingdoms. When the old order collapsed, the soldiers there opened their gates to refugees from both sides. Its beacon guided survivors along a road that was no longer safe.','대재앙은 아직 끝나지 않았다. 북쪽의 한 국경 초소는 한때 적대하던 두 나라의 영토를 구분하던 곳이었다. 옛 질서가 무너진 뒤 초소는 양측의 피난민을 받아들였고, 봉화는 위험해진 길 위에서 생존자들에게 안전한 방향을 알려 주었다.'),L('Three days ago, all contact with the outpost ceased. The last supply convoy never returned. Yet the beacon still burns, even in the rain. A newly formed guild sets out to learn what happened.','사흘 전, 초소와의 모든 연락이 끊겼다. 마지막 보급대도 돌아오지 않았다. 그런데 봉화만은 비가 내려도 여전히 타오르고 있다. 새로 결성된 길드가 그곳에서 무슨 일이 벌어졌는지 알아내기 위해 첫 원정에 나선다.')],
+  contractTitle:L('The expedition commission','원정 의뢰서'),
+  contract:L('“Find the living. Recover what you can, and discover why that fire will not go out.”','“살아 있는 자들을 찾아라. 회수할 수 있는 것을 회수하고, 그 불이 왜 꺼지지 않는지 밝혀라.”'),
+  objectiveTitle:L('Your mission','원정 목표'),
+  objective:L('Investigate the silent outpost, search for survivors, recover supplies and uncover the mystery of the burning beacon.','침묵에 빠진 초소를 조사하고, 생존자를 수색하며, 물자를 회수하고 꺼지지 않는 봉화의 수수께끼를 밝혀라.'),
+  partyTitle:L('Recommended company','권장 원정대'),
+  party:L('Five adventurers: one tank, three damage dealers and one healer. Bring a balanced company, not a particular class.','모험가 5명: 탱커 1명, 딜러 3명, 힐러 1명. 특정 클래스보다 균형 잡힌 원정대를 준비하라.'),
+  fieldTitle:L('A guide to the borderlands','국경지대 탐험 안내'),
+  fieldIntro:L('Beyond the abandoned checkpoint, the road divides. Weigh the dangers ahead against the needs of your companions.','버려진 검문소 너머에서 길이 갈라진다. 앞에 놓인 위험과 동료들의 상태를 살펴 경로를 선택하라.'),
+  locations:[
+    [L('Ruined Barracks','무너진 병영'),L('The remains of the old garrison. Be prepared for hostile encounters among the ruins.','옛 수비대가 주둔하던 곳의 잔해. 폐허 속에서 적과 마주칠 수 있다.')],
+    [L('Refugee Camp','피난민 야영지'),L('Search the abandoned tents for signs of those who sought refuge here.','버려진 천막 사이에서 이곳으로 피신했던 사람들의 흔적을 찾아보라.')],
+    [L('Armory','무기고'),L('A dangerous detour for companies willing to face a stronger foe.','더 강력한 적에게 도전하려는 원정대를 위한 위험한 우회로.')],
+    [L('Supply Depot & Sealed Quarters','보급 창고와 폐쇄된 막사'),L('Seek rest at the depot or explore the sealed quarters for useful equipment.','보급 창고에서 휴식을 취하거나 폐쇄된 막사를 탐색해 쓸 만한 장비를 찾아보라.')],
+    [L('Beacon Tower','봉화탑'),L('All roads lead toward the tower and its mysterious flame. Prepare before ascending.','모든 길은 수수께끼의 불꽃이 타오르는 봉화탑으로 향한다. 오르기 전에 충분히 준비하라.')]],
+  dangersTitle:L('Threats along the road','길 위의 위협'),
+  dangers:L('Blighted hounds and fallen soldiers haunt the outpost. Expect fast melee foes, ranged threats and defenders that are difficult to bring down.','변질된 들개와 쓰러진 병사들이 초소를 배회한다. 빠른 근접 적과 원거리 위협, 쉽게 쓰러지지 않는 방어형 적에 대비하라.'),
+  adviceTitle:L('A guildmaster’s counsel','길드장을 위한 조언'),
+  advice:L('Read scouting reports before battle. Protect the rear line, keep your healer safe and choose between dangerous encounters, rest and exploration according to your company’s condition.','전투에 앞서 정찰 보고서를 살펴라. 후열과 힐러를 보호하고, 원정대의 컨디션에 따라 위험한 전투와 휴식, 탐색 사이에서 선택하라.'),
+  rewardsTitle:L('Spoils of the expedition','원정의 전리품'),
+  rewards:L('The outpost holds equipment suited to a newly formed guild, including weapons, armor and useful trinkets. Common and green-quality equipment can help prepare your adventurers for later expeditions.','초소에서는 새로 결성된 길드에 어울리는 무기와 방어구, 장신구를 찾아볼 수 있다. 일반 및 녹색 등급 장비를 갖추어 이후 원정에 대비하라.'),
+  closing:L('The beacon still burns. Who will answer its call?','봉화는 아직 타오른다. 누가 그 부름에 응답할 것인가?')
+};

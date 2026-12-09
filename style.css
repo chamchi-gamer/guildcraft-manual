@@ -48,3 +48,17 @@ html[lang=ko] .entry dt,html[lang=ko] .small-index{font-variant:normal}
 
 /* v0.6: Faction chapter and heraldic plates */
 .main-nav{grid-template-columns:repeat(5,minmax(0,1fr))}.main-nav a{overflow-wrap:anywhere}.faction-filters{flex-wrap:wrap}.faction-head{align-items:flex-start}.faction-plate{margin:0;width:122px;flex:0 0 122px;text-align:center}.faction-art{padding:5px;width:100%;aspect-ratio:1;background:#e5d4b3;border:3px double #a38959;cursor:zoom-in}.faction-art img{width:100%;height:100%;object-fit:contain;display:block}.faction-plate figcaption{font-size:11px;line-height:1.4;color:#76563d;margin:5px 0}.heraldic-colors{display:flex;gap:3px;justify-content:center}.heraldic-colors span{width:15px;height:9px;border:1px solid #77664e}.faction-motto{font-style:italic;color:#795d42;font-size:14px}.faction-section+.faction-section{margin-top:24px}.spread+.spread{margin-top:18px}.faction-preview{display:flex;gap:7px;margin:9px 0 13px}.faction-preview img{width:calc((100% - 28px)/5);aspect-ratio:1;object-fit:contain;border:1px solid #a98e60;background:#e4d5b9}.faction-relations{padding:8px 10px;font-size:13px;margin:12px 0 0}.faction-relations ul{list-style:none;padding:0;margin:8px 0 0}.faction-relations li{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:5px 0;border-top:1px dotted #bba786}.faction-relations strong{white-space:nowrap;font-size:12px}.relation-allied,.relation-friendly{color:#3e6446}.relation-tense{color:#865d28}.relation-hostile{color:#903e34}.relation-neutral{color:#6f6356}.faction-tier-list dt{font-weight:bold;color:#784e32}.faction-tier-list dd{margin:0 0 9px;font-size:14px}html[lang=ko] .faction-entry dl,html[lang=ko] .faction-tier-list dd{font-size:15px;line-height:1.65}@media(max-width:760px){.main-nav a{font-size:clamp(11px,2.8vw,14px);padding-inline:2px}.faction-plate{width:92px;flex-basis:92px}.faction-head h3{font-size:20px}.faction-filters button{font-size:12px;padding:6px 8px}}@media(max-width:380px){.faction-plate{width:74px;flex-basis:74px}.faction-head{gap:9px}}
+
+/* The Last Beacon: printed field-guide treatment */
+.beacon-feature{border-top:3px double var(--rule);padding-top:18px;margin-top:22px}
+.beacon-kicker{color:#855838;font-size:12px;letter-spacing:.12em;font-weight:bold}
+.beacon-title{font-size:clamp(29px,3.5vw,46px);margin:7px 0 3px;color:#60382b;line-height:1.15}
+.beacon-region{font-size:14px;font-style:italic;color:#755a3c;margin-bottom:19px}
+.beacon-commission{border:3px double #aa936b;background:#e8d9b94d;padding:16px 18px;margin:22px 0}
+.beacon-commission blockquote{border:0;padding:0;margin:9px 0 0;font-size:19px;line-height:1.55}
+.beacon-party{border-top:1px solid var(--rule);margin-top:20px;padding-top:14px}
+.beacon-party p{margin:8px 0 12px}.beacon-party .raid-role{margin-bottom:0}
+.beacon-locations .entry{padding:7px 0 10px}.beacon-locations .entry h3{font-size:19px}.beacon-locations .entry p{margin-bottom:5px}
+.expedition-general{margin-top:24px}
+html[lang=ko] .beacon-region{font-style:normal}html[lang=ko] .beacon-kicker{letter-spacing:.04em}
+@media(max-width:760px){.beacon-commission{padding:12px}.beacon-commission blockquote{font-size:17px}.expedition-general{margin-top:15px}}
