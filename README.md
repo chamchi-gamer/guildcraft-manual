@@ -20,10 +20,24 @@ Open `index.html` in a browser, or run `python -m http.server 8000` from this fo
 ## Editing and translations
 
 - `content.js`: chapter names, copy, lore, races, classes and artwork metadata. Most localized fields are `{en, ko}`; compact rows use English/Korean pairs. To add a third language, add its code and display name to `LANGUAGES`, then populate `EXTRA_TRANSLATIONS[code]` with English-source-to-translation mappings. This handles both compact pairs and inline headings. Localized objects can also receive a new locale key directly. Missing translations fall back to English. The dropdown is generated from `LANGUAGES`. Review chapter numbering, typography and direction for new locales.
+- `public.js`: localized player-facing racial traits, class passives, signature skills, buffs and synergies, without internal coefficients.
 - `app.js`: chapter rendering, role filtering, language preference and gallery lightbox.
 - `style.css`: responsive two-page printed manual styling, including Korean typography.
 - `assets/`: six supplied Guildcraft project images and four decorative engravings extracted from the generated site mockup. Third-party reference images were deliberately excluded. Verify ownership and publication permissions before publishing.
 
 ## Editorial notes
 
-The user's core story and game loop are retained. Proper names, dates, class abilities, relationship details and building candidates are provisional; the public pages omit editorial status labels at the project owner’s request; removal of those labels does not itself finalize the lore. The sealed history panel contains potential spoilers and should be reviewed before public release. The title has not been trademark-cleared. No claim is made that the site or the game is already published.
+The user's core story and game loop are retained. Proper names, dates, class abilities, relationship details and building candidates are provisional; the public pages omit editorial status labels at the project owner’s request; removal of those labels does not itself finalize the lore. The sealed history disclosure was removed from the public source in v0.5. The title has not been trademark-cleared. No claim is made that the site or the game is already published.
+
+
+## v0.4
+- Added player-facing summaries for race traits, class identities, party buffs, combat synergies, and guild doctrines.
+- Added original manual-style icon sets for races, classes, realms, and combat systems.
+- Preserved bilingual manual structure (English / Korean).
+
+## v0.5
+- Public handbook aligned with the Unity Spark design v1.0: 10 races, 12 classes, 36 signature skills, 41 buffs/utility entries, 13 synergies.
+- Added party composition, guild preparations, condition and bonds, and example tactical styles.
+- Removed secret history payload and optimized existing 36 illustrated icons as WebP. No original atlases or internal game-design files are included.
+- Replaced the previous realm-rendering error. Validated 22 localized page/filter renders using a JavaScript DOM stub; actual browser layout and Unity gameplay were not tested.
+- Mechanics are design descriptions, not confirmation of implementation in the current game.

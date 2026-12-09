@@ -14,3 +14,34 @@ html[lang=ko] .spec{line-height:1.6;font-size:15px}
 html[lang=ko] .entry dl{font-size:15px}
 html[lang=ko] .entry dt,html[lang=ko] .small-index{font-variant:normal}
 @media(max-width:760px){.masthead{padding:46px 15px 10px}.brand{width:min(100%,540px)}.brand small{font-size:16px}.mast-art{opacity:.22}html[lang=ko] body{font-size:16px}}
+
+/* v0.4 manual additions */
+.entry-head{display:flex;align-items:flex-start;gap:16px}
+.entry-head>div{min-width:0}
+.entry-icon{width:88px;height:88px;flex:0 0 88px;object-fit:cover;border:2px solid #8e7450;background:#e3d2b2;box-shadow:0 1px 0 #fff7, inset 0 0 0 1px #eeddbe}
+.realm-icon{width:94px;height:94px;flex-basis:94px}
+.class-icon{width:92px;height:92px;flex-basis:92px}
+.icon-entry .entry-head h3{margin-top:1px}
+.callout-box{margin:10px 0 0;padding:10px 12px;border:1px solid #b9a785;background:#f5ecd9;box-shadow:inset 0 0 0 1px #fff5dd}
+.callout-box h4{margin:0 0 5px;color:#6a3f2e;font-size:16px;line-height:1.3}
+.callout-box p{margin:0;font-size:14px}
+.synergy-note{margin:10px 0 2px;font-size:14px;color:#6d5338}
+.system-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 18px}
+.system-card{display:flex;gap:12px;padding:10px;border:1px solid #b9a785;background:#f6edd9;align-items:flex-start}
+.system-card img{width:72px;height:72px;flex:0 0 72px;object-fit:cover;border:1px solid #8f7751;background:#e4d1ae}
+.system-card h4{margin:0 0 5px;color:#5d382a;font-size:16px}
+.system-card p{margin:0;font-size:14px;line-height:1.45}
+.doctrine-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 0}
+.doctrine-card{padding:12px;border:1px solid #bca682;background:#f5ecd8}
+.doctrine-card h4{margin:0 0 5px;color:#5f3a2c;font-size:17px}
+.doctrine-card p{margin:0;font-size:14px;line-height:1.5}
+.chip-row{display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:inline-block;padding:7px 10px;border:1px solid #a88b5d;background:#efe1c4;font-size:13px;line-height:1.35}
+.expect-list{margin-top:10px}
+@media(max-width:900px){.entry-icon,.realm-icon,.class-icon{width:76px;height:76px;flex-basis:76px}.system-grid,.doctrine-grid{grid-template-columns:1fr}}
+@media(max-width:760px){.entry-head{gap:12px}.entry-icon,.realm-icon,.class-icon{width:68px;height:68px;flex-basis:68px}.callout-box h4,.system-card h4,.doctrine-card h4{font-size:15px}.callout-box p,.system-card p,.doctrine-card p{font-size:14px}}
+
+/* Player compendium additions */
+.skill-name{font-weight:700;color:#754b31;margin:2px 0 3px}.buff-list{margin:10px 0 0;padding:8px 10px}.buff-row{display:grid;grid-template-columns:90px minmax(0,1fr);gap:8px;padding:8px 0;border-top:1px dotted var(--rule);font-size:14px;line-height:1.45}.buff-row:first-of-type{margin-top:8px}.buff-row b,.buff-row div>span{display:block}.scope{align-self:start;color:#654a32;font-size:11px;font-weight:700;border:1px solid var(--rule);padding:3px 4px;text-align:center}.party-diagram{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:15px 0}.party-diagram>div{border:3px double var(--rule);padding:8px}.party-diagram .raid-role{margin:8px 0 0}.party-diagram .raid-role span{flex-basis:44px}.handbook-note{border-top:1px dotted var(--rule);padding-top:10px;margin-top:17px}.synergy-list .entry{padding:9px 0}.synergy-list h3{font-size:18px}.synergy-list p{font-size:14px}html[lang=ko] .buff-row,html[lang=ko] .synergy-list p{font-size:15px;line-height:1.6}@media(max-width:600px){.party-diagram{grid-template-columns:1fr}.buff-row{grid-template-columns:70px minmax(0,1fr)}}
+
+.synergy-entry,.guild-intro{display:flex;align-items:flex-start;gap:10px}.synergy-entry>div,.guild-intro>p{min-width:0}.synergy-icon{width:48px;height:48px;object-fit:cover;border:1px solid var(--rule);flex:0 0 48px}
