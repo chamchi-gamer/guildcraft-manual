@@ -1,4 +1,4 @@
-// Public Field Manual data.
+// Guildcraft Field Manual
 const L=(en,ko)=>({en,ko});
 const LANGUAGES={
  "en": "English",
@@ -183,8 +183,8 @@ const CHAPTERS=[
 ];
 const COVER={
  "subtitle": {
-  "en": "A companion to the Age of Broken Crowns",
-  "ko": "부서진 왕관의 시대를 위한 안내서"
+  "en": "Being a record of the old peoples, their banners, and the calamity now upon us",
+  "ko": "옛 종족과 그들의 깃발, 그리고 오늘의 재앙에 관한 기록"
  },
  "tag": {
   "en": "HEROES FALL. GUILDS ENDURE.",
@@ -195,8 +195,8 @@ const COVER={
   "ko": "도판 I · 붉은 하늘 아래"
  },
  "intro": {
-  "en": "The Catastrophe has only recently begun. Roads are cut, orders go unanswered, and refugees gather beneath improvised banners. You lead a guild formed not to save the world, but to survive it. This manual records the peoples, traditions and dangers awaiting your company.",
-  "ko": "대재앙은 발생한 지 얼마 되지 않았다. 길이 끊기고 명령은 응답을 잃었으며 피난민들이 급조된 깃발 아래 모인다. 당신은 세계를 구하기 위해서가 아니라 살아남기 위해 결성된 길드의 장이다. 이 안내서는 원정대가 마주할 종족과 전통, 위협을 기록한다."
+  "en": "Not long ago, a traveller could cross the border of one kingdom and find a different coin, a different tongue and a different law on the other side. Now the roads are broken, the messengers do not return, and the names of cities are spoken with a question rather than a certainty. No map can tell us which gates still stand open.\nThose who remain gather beneath whatever banners they can raise. A knight without a lord, a craftsman without a forge and a wanderer without a road must learn to share one fire. These pages preserve what we know of the world that was, and what little we have learned of the dangers that lie ahead.",
+  "ko": "얼마 전까지만 해도 여행자는 왕국의 국경을 넘으며 다른 화폐와 언어, 법률을 마주하곤 했다. 이제 길은 끊기고 전령은 돌아오지 않는다. 사람들은 도시의 이름을 입에 올릴 때마다 그곳이 아직 건재한지 묻는다. 어느 성문이 여전히 열려 있는지 알려 줄 지도는 없다.\n살아남은 자들은 손에 닿는 천 조각으로 깃발을 세운다. 주군을 잃은 기사와 대장간을 잃은 장인, 길을 잃은 방랑자가 이제 하나의 모닥불을 나누어야 한다. 이 책에는 우리가 알던 옛 세계와 앞으로 마주할 위험에 관해 전해지는 얼마 안 되는 기록을 모았다."
  },
  "browse": {
   "en": "Within this volume",
@@ -214,8 +214,8 @@ const HISTORY=[
    "ko": "왕관의 시대"
   },
   {
-   "en": "Nations traded, fought and made alliances. Race and citizenship were never the same thing; many cultures shared roads, markets and knowledge.",
-   "ko": "국가들은 교역하고 전쟁을 벌이며 동맹을 맺었다. 종족과 국적은 같지 않았으며 여러 문화가 길과 시장, 지식을 공유했다."
+   "en": "In the days of the old crowns, the world was never one kingdom, nor was peace its natural condition. Trade caravans carried dwarven metalwork and distant books through human towns, while elven scholars and wandering Furkin followed roads that crossed many frontiers. Kings swore alliances and broke them; a border that brought prosperity in one generation might become a battlefield in the next. Peoples mingled long before the present calamity, and their histories cannot be separated cleanly by blood.",
+   "ko": "옛 왕관의 시대에도 세상은 하나의 왕국이 아니었으며 평화 또한 당연한 것이 아니었다. 상단은 드워프의 금속 제품과 먼 지방의 서적을 인간의 도시로 실어 날랐고, 엘프 학자와 퍼킨 여행자들은 여러 국경을 넘나들었다. 군주들은 동맹을 맺고 파기했다. 한 세대에 번영을 가져온 국경이 다음 세대에는 전장이 되기도 했다. 종족들은 재앙이 닥치기 훨씬 전부터 함께 살아왔기에, 그 역사를 혈통에 따라 나누어 기록할 수는 없다."
   }
  ],
  [
@@ -224,12 +224,12 @@ const HISTORY=[
    "ko": "대재앙 이전"
   },
   {
-   "en": "An old war",
-   "ko": "오래된 전쟁"
+   "en": "The war of the three banners",
+   "ko": "세 깃발의 전쟁"
   },
   {
-   "en": "Human, elven and dwarven forces joined against orc and goblin forces. Different peoples remember the war differently; its causes and outcome are not recorded here.",
-   "ko": "인간·엘프·드워프 세력은 연합하여 오크·고블린 세력과 싸운 적이 있다. 종족마다 그 전쟁에 대한 기억은 다르며 원인과 결과는 이곳에 기록하지 않는다."
+   "en": "Among the old wars, many accounts recall a campaign in which human, elven and dwarven hosts stood together against orc and goblin forces. Some chroniclers call it the War of Three Banners. Dwarven songs remember the warrior who held a bridge alone while his companions withdrew. Other peoples tell the story from the opposite bank. Neither the first cause nor the judgment of that war is agreed upon in all surviving accounts. Its scars remain in the old fortifications and in the grudges carried by those who now share a guild banner.",
+   "ko": "옛 전쟁의 기록 가운데 인간과 엘프, 드워프의 군세가 오크와 고블린의 세력에 맞서 함께 싸웠다는 이야기가 남아 있다. 일부 기록자는 이를 세 깃발의 전쟁이라 부른다. 드워프의 노래는 동료가 철수할 때 홀로 교량을 지켰던 전사를 기억한다. 강 건너편에는 또 다른 이야기가 전해진다. 전쟁의 발단과 그 옳고 그름에 대해서는 남은 기록들조차 일치하지 않는다. 오래된 요새와 오늘날 같은 길드 깃발 아래 모인 이들의 원한에는 여전히 그 전쟁의 흔적이 남아 있다."
   }
  ],
  [
@@ -242,8 +242,8 @@ const HISTORY=[
    "ko": "대재앙"
   },
   {
-   "en": "A terrible upheaval spread across the known lands. Armies resisted, roads failed and communications broke down. No survivor knows its full extent or true cause.",
-   "ko": "끔찍한 재앙이 알려진 땅으로 확산되었다. 군대가 맞섰지만 도로와 연락망은 무너졌다. 재앙의 전체 범위와 진짜 원인은 누구도 알지 못한다."
+   "en": "The first warnings did not reach every town at once. Some still believed their armies could contain the danger when the roads began to fail. Orders ceased to arrive; isolated garrisons were left to their own judgment. Fragments of testimony speak of strange creatures and events that old learning could not explain. Yet neither the cause of the Catastrophe nor the extent of its reach is known. A report of silence is not proof that a kingdom has fallen.",
+   "ko": "첫 경고가 모든 마을에 동시에 닿은 것은 아니었다. 길이 끊기기 시작할 때에도 군대가 위협을 막아낼 수 있으리라 믿는 이들이 있었다. 명령은 도착하지 않았고 고립된 수비대는 스스로 판단해야 했다. 남은 증언에는 기이한 괴물과 옛 지식으로 설명할 수 없는 현상이 등장한다. 그러나 대재앙의 원인도 그 범위도 알려지지 않았다. 소식이 끊겼다는 사실만으로 왕국이 멸망했다고 말할 수는 없다."
   }
  ],
  [
@@ -256,8 +256,8 @@ const HISTORY=[
    "ko": "길드의 시대"
   },
   {
-   "en": "The disaster is still unfolding. Survivors gather beneath improvised banners in search of shelter, supplies and comrades. No one knows which kingdoms still stand.",
-   "ko": "재앙은 아직 진행 중이다. 생존자들은 거처와 물자, 동료를 찾아 급조한 깃발 아래 모인다. 어떤 왕국이 아직 건재한지는 알 수 없다."
+   "en": "The calamity has not passed. At makeshift camps, people who once served different lords now mend the same palisades and count the same dwindling provisions. Their banners are newly sewn, their halls little more than shelter from the weather. They call themselves guilds, bound less by a vision of glory than by the need to live through another day. Old loyalties have not vanished; whether these new bonds can endure is a question for those who carry them into battle.",
+   "ko": "재앙은 아직 끝나지 않았다. 급히 마련된 야영지에서는 서로 다른 군주를 섬기던 이들이 같은 목책을 고치고 줄어드는 식량을 헤아린다. 그들의 깃발은 이제 막 기워졌고 회관이라 부르는 곳도 겨우 비바람을 피할 정도다. 그들은 스스로를 길드라 부른다. 영광의 약속보다 하루를 더 살아남아야 한다는 절박함이 그들을 묶고 있다. 옛 충성심은 사라지지 않았다. 새로운 유대가 얼마나 오래 이어질지는 그 깃발을 들고 싸우는 이들에게 달려 있다."
   }
  ]
 ];
@@ -267,8 +267,8 @@ const CLASSES=[
   "전사",
   null,
   {
-   "en": "Steel, discipline and battlefield experience.",
-   "ko": "강철과 규율, 전장의 경험."
+   "en": "Long before the Catastrophe, warriors stood in the ranks of royal armies, clan hosts and companies of mercenaries. Their training is the art of holding a line when others falter, or breaking an enemy’s line when the moment comes.",
+   "ko": "대재앙 이전부터 전사는 왕국의 군대와 부족의 군세, 용병단의 대열에 섰다. 동료가 흔들릴 때 전열을 지키거나 때가 왔을 때 적의 전열을 무너뜨리는 것이 그들의 기예다."
   },
   []
  ],
@@ -277,8 +277,8 @@ const CLASSES=[
   "성기사",
   null,
   {
-   "en": "Sacred vows survive the fall of their temples.",
-   "ko": "신전이 무너져도 성스러운 맹세는 남는다."
+   "en": "A paladin’s shield is borne in service of a sacred oath. In the old kingdoms, knightly orders and temples taught the arts of protection and judgment. A fallen temple need not mean a broken vow.",
+   "ko": "성기사의 방패는 성스러운 맹세를 위해 들어 올리는 것이다. 옛 왕국의 기사단과 신전에서는 보호와 심판의 기예를 가르쳤다. 신전이 무너졌다고 맹세마저 깨지는 것은 아니다."
   },
   []
  ],
@@ -287,8 +287,8 @@ const CLASSES=[
   "사냥꾼",
   null,
   {
-   "en": "Trackers and survivalists of the wilderness.",
-   "ko": "야생의 추적자이자 생존 전문가."
+   "en": "Hunters know the signs left in mud, the habits of beasts and the value of a well-placed arrow. Their eyes and knowledge once guided travellers through wild places; the guilds have greater need of them now.",
+   "ko": "사냥꾼은 진흙에 남은 흔적과 야수의 습성, 정확히 날아간 화살의 가치를 안다. 그들의 눈과 지식은 여행자를 야생에서 인도해 왔으며 오늘의 길드에는 그 재능이 더욱 필요하다."
   },
   []
  ],
@@ -297,8 +297,8 @@ const CLASSES=[
   "도적",
   null,
   {
-   "en": "Unseen hands wield unconventional methods.",
-   "ko": "보이지 않는 손은 비정규 전술을 활용한다."
+   "en": "Not every rogue learned the trade in a thieves’ den. Scouts, locksmiths and guides have long relied on quiet feet and quick hands. On the battlefield they wait for the opening another warrior creates.",
+   "ko": "모든 도적이 도둑의 소굴에서 기예를 배운 것은 아니다. 척후병과 자물쇠 기술자, 길잡이들은 오래전부터 조용한 발걸음과 민첩한 손에 의지했다. 전장에서는 동료가 만들어 낸 빈틈을 기다린다."
   },
   []
  ],
@@ -307,8 +307,8 @@ const CLASSES=[
   "마법사",
   null,
   {
-   "en": "Scholars of the laws underlying magic.",
-   "ko": "마법을 이루는 법칙을 연구하는 학자."
+   "en": "Mages have studied the laws of spellcraft in schools, libraries and private chambers since the old age. To shape flame, frost or arcane force is to wield learning as a weapon, but knowledge alone does not guarantee safety.",
+   "ko": "마법사는 옛 시대부터 학파와 도서관, 개인 연구실에서 주문의 법칙을 연구해 왔다. 화염과 냉기, 비전의 힘을 빚는 것은 지식을 무기로 삼는 일이지만 지식만으로 안전이 보장되지는 않는다."
   },
   []
  ],
@@ -317,8 +317,8 @@ const CLASSES=[
   "사제",
   null,
   {
-   "en": "Faith, spiritual care and sanctuary.",
-   "ko": "신앙과 영혼의 돌봄, 성역."
+   "en": "Priests tended the wounded, buried the dead and offered sanctuary long before the old temples fell silent. In a company they keep faith with the living through healing, purification and protection.",
+   "ko": "사제는 옛 신전이 침묵하기 오래전부터 부상자를 돌보고 죽은 자를 묻으며 안식을 제공했다. 원정대에서는 치유와 정화, 보호를 통해 산 자와의 약속을 지킨다."
   },
   []
  ],
@@ -327,8 +327,8 @@ const CLASSES=[
   "주술사",
   null,
   {
-   "en": "Mediators between spirits and the living.",
-   "ko": "정령과 산 자 사이를 중재한다."
+   "en": "Shamans keep traditions that bind the living to spirits and ancestral knowledge. Orc and troll rites have their own histories; neither can be understood merely as a lesser form of scholarly magic.",
+   "ko": "주술사는 산 자와 정령, 조상의 지식을 잇는 전통을 간직한다. 오크와 트롤의 의례에는 저마다의 역사가 있으며 학술 마법의 미숙한 형태로 이해할 수는 없다."
   },
   []
  ],
@@ -337,8 +337,8 @@ const CLASSES=[
   "드루이드",
   null,
   {
-   "en": "Guardians of growth, decay and renewal.",
-   "ko": "성장과 쇠퇴, 순환의 수호자."
+   "en": "Druids follow the cycles of growth and decay, learning to draw upon the resilience of the living world. Their arts may shelter a companion, restrain a foe or turn nature’s power against a threat.",
+   "ko": "드루이드는 성장과 쇠퇴의 순환을 따르며 살아 있는 세계의 회복력을 활용하는 법을 익힌다. 그 기예는 동료를 보호하고 적을 속박하며 자연의 힘으로 위협에 맞서기도 한다."
   },
   []
  ],
@@ -347,8 +347,8 @@ const CLASSES=[
   "흑마법사",
   null,
   {
-   "en": "Researchers of forbidden powers and binding pacts.",
-   "ko": "금지된 힘과 계약을 연구하는 자."
+   "en": "The arts of curses, bindings and forbidden pacts have always inspired both fascination and fear. Warlocks pursue such powers by many paths; the purpose for which a spell is used matters as much as its source.",
+   "ko": "저주와 구속, 금지된 계약의 기예는 오래전부터 호기심과 두려움을 함께 불러일으켰다. 흑마법사는 여러 길을 통해 그 힘을 추구하며 주문의 근원만큼이나 그것을 사용하는 목적이 중요하다."
   },
   []
  ],
@@ -357,8 +357,8 @@ const CLASSES=[
   "음유시인",
   null,
   {
-   "en": "Traveling keepers of histories and song.",
-   "ko": "역사와 노래를 전하는 방랑자."
+   "en": "Bards carried news, stories and songs between the cities of the old world. Their voices kept histories alive even where books were scarce. In battle a familiar refrain may lend courage and rhythm to a weary company.",
+   "ko": "음유시인은 옛 도시들 사이를 오가며 소식과 이야기, 노래를 전했다. 책이 귀한 곳에서도 그 목소리는 역사를 이어 주었다. 전장에서는 익숙한 노랫가락이 지친 동료에게 용기와 호흡을 되찾게 할 수 있다."
   },
   []
  ],
@@ -367,8 +367,8 @@ const CLASSES=[
   "수도사",
   null,
   {
-   "en": "Disciplined body and mind become weapons.",
-   "ko": "단련한 육체와 정신을 무기로 삼는다."
+   "en": "Monastic disciplines teach that a weapon is not the only means of mastering a fight. Through the training of body and mind, monks learn to turn aside danger, strike with purpose and aid those who stand beside them.",
+   "ko": "수도사의 전통은 무기만이 싸움을 다스리는 수단은 아니라고 가르친다. 육체와 정신의 수련을 통해 위험을 흘려보내고 정확히 타격하며 곁에 선 이들을 돕는 법을 배운다."
   },
   []
  ],
@@ -377,16 +377,16 @@ const CLASSES=[
   "기술자",
   null,
   {
-   "en": "Craft, alchemy and devices rebuild civilization.",
-   "ko": "제작과 연금술, 장치로 문명을 재건한다."
+   "en": "Artificers earned their place in workshops and laboratories, turning metals, reagents and clever devices to practical ends. In the field a remedy, a repaired mechanism or an explosive can be as decisive as a spell.",
+   "ko": "기술자는 공방과 연구실에서 금속과 시약, 기발한 장치를 실용적인 목적으로 활용하며 자리를 얻었다. 원정에서는 약제 하나와 수리한 장치, 폭발물이 주문만큼 결정적일 때도 있다."
   },
   []
  ]
 ];
 const GUILD={
  "intro": {
-  "en": "As old institutions lose their ability to protect people, survivors form independent guilds. The guildmaster’s first task is to keep companions alive and build a place to return to.",
-  "ko": "기존 조직이 사람들을 지키지 못하자 생존자들이 독립 길드를 결성한다. 길드장의 첫 임무는 동료를 살리고 돌아올 거점을 마련하는 것이다."
+  "en": "A guild is born wherever the old protection fails and people agree to stand together. Its first hall may be no more than a roof patched against rain. Its first stores may consist of what a handful of companions carried from the road. Before the guildmaster dreams of renown, there must be food, a place to rest and enough hands to defend the camp.",
+  "ko": "옛 질서의 보호가 닿지 않는 곳에서 사람들이 함께 서기로 뜻을 모으면 길드가 태어난다. 첫 회관은 비를 막으려고 기운 지붕에 불과할지도 모른다. 첫 보급품은 몇몇 동료가 길 위에서 가져온 물건이 전부일 수도 있다. 길드장이 명성을 꿈꾸기 전에 식량과 쉴 곳, 야영지를 지킬 손이 있어야 한다."
  },
  "charter": {
   "en": "Beneath the banner, lay down the crown. Betray neither companion nor contract. Remember those who fall, and guard the tomorrow of those who remain.",
@@ -431,14 +431,14 @@ const GUILD={
   ]
  ],
  "relationships": {
-  "en": "Old allegiances influence dialogue and party composition. An Arden veteran may distrust a Grey March warrior, but a Free Cities upbringing or shared battles can change that relationship. Race is not destiny; individual experience matters.",
-  "ko": "옛 소속은 대화와 파티 구성에 영향을 준다. 아르덴의 참전 용사는 회색황야 전사를 불신할 수 있지만, 자유도시에서의 성장 경험이나 공동 전투를 통해 관계가 달라질 수 있다. 종족이 운명을 결정하지 않으며 개인의 경험이 중요하다."
+  "en": "Old banners are not so easily forgotten. An Arden veteran may still remember the battles against the Grey March; a warrior of the March may remember a different injury. Sharing a watch or surviving the same battle can change the way two companions regard one another, though a new charter alone cannot erase their histories.",
+  "ko": "옛 깃발은 그리 쉽게 잊히지 않는다. 아르덴의 참전 용사는 회색황야와 벌인 전투를 기억할 것이며 회색황야의 전사는 또 다른 상처를 기억할 수 있다. 함께 불침번을 서고 같은 전투에서 살아남는 경험은 서로를 바라보는 시선을 바꿀 수 있지만, 새로운 헌장 한 장으로 그들의 역사가 지워지지는 않는다."
  }
 };
 const EXP={
  "intro": {
-  "en": "A guild sends a party of up to ten into branching expeditions. Along the way, encounters and resources shape the journey. At critical points, consecutive raid bosses test the party. A cleared raid opens the next session; a party wipe returns the player to the guild base, where recovered resources can support construction and operations.",
-  "ko": "길드는 최대 10명의 파티를 분기형 원정에 파견한다. 전투와 자원이 여정을 변화시키며 일정 지점에서는 연속 레이드 보스들이 파티를 시험한다. 레이드 클리어 후 다음 세션으로 진입하고 전멸하면 길드 거점으로 돌아와 수집한 자원으로 건설과 운영을 진행한다."
+  "en": "Beyond the camp lie roads no longer watched, abandoned stores and places where survivors may still wait for help. Send a company of up to ten adventurers, choose their route and weigh the danger against what may be recovered. When the guild has cleared the required expeditions, it can attempt a raid, a succession of formidable boss battles. Victory opens the next chapter of the campaign. A defeated company returns to the guild base; recovered resources can help rebuild and prepare another expedition.",
+  "ko": "야영지 너머에는 더 이상 경비가 없는 도로와 방치된 보급소, 아직 구조를 기다리는 이들이 있을지도 모르는 장소가 있다. 최대 열 명의 모험가를 파견하여 경로를 고르고 위험과 회수할 수 있는 물자의 가치를 저울질하라. 필요한 던전을 클리어하면 강적들과 연달아 맞서는 레이드에 도전할 수 있다. 승리는 다음 여정을 열어 주며, 패배한 원정대는 길드 거점으로 돌아온다. 회수한 자원은 거점을 재건하고 다음 원정을 준비하는 데 쓰인다."
  },
  "steps": [
   [
@@ -659,12 +659,12 @@ const LAST_BEACON={
  },
  "story": [
   {
-   "en": "A beacon still burns at a fortress in the north. Survivors hope that soldiers, food, weapons or shelter remain there, but communications are unreliable and the roads are unsafe.",
-   "ko": "북쪽 국경 요새의 봉화가 여전히 타오른다. 생존자들은 군대와 식량, 무기, 쉼터가 남아 있기를 바라지만 연락은 제대로 닿지 않고 길의 안전도 보장되지 않는다."
+   "en": "A beacon still burns above the northern border fortress. Its light once guided travellers and warned the frontier of danger. Now those who see it from afar dare to hope that a garrison still holds the walls, and that there might be food, weapons and somewhere to sleep without fear. No trustworthy message has reached the camp to confirm it.",
+   "ko": "북쪽 국경 요새 위에 아직 봉화가 타오른다. 한때 그 불빛은 여행자의 길을 밝히고 변경에 위험을 알렸다. 이제 멀리서 봉화를 바라보는 사람들은 수비대가 아직 성벽을 지키고 있으리라, 식량과 무기, 두려움 없이 잠들 곳이 남아 있으리라 기대한다. 그러나 이를 확인해 줄 믿을 만한 소식은 야영지에 닿지 않았다."
   },
   {
-   "en": "A newly formed guild sets out in search of somewhere safe. It is not a quest to save the world, but a struggle to survive.",
-   "ko": "새롭게 결성된 길드는 안전한 장소를 찾아 떠난다. 세계를 구하기 위한 여정이 아니라 살아남기 위한 첫 원정이다."
+   "en": "The roads grow more dangerous and the supplies at camp will not last. The newly raised guild must decide whether to follow that distant fire. There is no king to commission this journey and no promise of glory. For now, finding somewhere safe is enough.",
+   "ko": "길은 갈수록 위험해지고 야영지의 물자도 오래 버티지 못할 것이다. 이제 막 깃발을 세운 길드는 저 먼 불빛을 따라갈지 결정해야 한다. 원정을 명할 왕도 영광의 약속도 없다. 지금은 안전한 곳을 찾는 것만으로 충분하다."
   }
  ],
  "contractTitle": {
@@ -706,8 +706,8 @@ const LAST_BEACON={
     "ko": "제1막 · 버려진 국경지대"
    },
    {
-    "en": "Hungry beasts, raiders and displaced survivors line the roads. Look for traces of those who travelled before you.",
-    "ko": "굶주린 야수와 약탈자, 피난민이 길 위에 있다. 먼저 떠난 이들의 흔적을 찾아보라."
+    "en": "Beyond the camp, hungry beasts haunt the roads and raiders take advantage of the broken watch. Refugees gather wherever a fire can be kept alive. A plundered village and the abandoned remains of a caravan bear witness to those who took the same road before you.",
+    "ko": "야영지를 나서면 굶주린 야수가 길을 배회하고 약탈자가 무너진 경비를 틈탄다. 피난민들은 불을 피울 수 있는 곳이면 어디든 모인다. 약탈당한 마을과 버려진 마차의 잔해에는 앞서 같은 길을 떠난 이들의 흔적이 남아 있다."
    }
   ],
   [
@@ -716,8 +716,8 @@ const LAST_BEACON={
     "ko": "제2막 · 침묵하는 수비대"
    },
    {
-    "en": "Explore the fortress defenses and barracks, and seek survivors and supplies among the abandoned military facilities.",
-    "ko": "요새의 방어시설과 병영을 지나 버려진 군사 시설에서 생존자와 물자를 찾아라."
+    "en": "The road reaches the outer defences of the fortress, its barracks and the improvised shelters left behind by the garrison. Search for those who still need aid, and for equipment that can be put to use. The signs of recent disorder should not be mistaken for the ruins of some long-forgotten age.",
+    "ko": "길은 요새의 외곽 방어시설과 병영, 수비대가 급히 마련했던 쉼터로 이어진다. 여전히 도움을 기다리는 이와 다시 사용할 수 있는 장비를 찾아라. 최근의 혼란이 남긴 흔적을 오래전에 잊힌 시대의 폐허로 오해해서는 안 된다."
    }
   ],
   [
@@ -726,8 +726,8 @@ const LAST_BEACON={
     "ko": "제3막 · 꺼지지 않는 불꽃"
    },
    {
-    "en": "The journey climbs toward the beacon. Strange reports of the dead make careful preparation essential.",
-    "ko": "여정은 봉화탑을 향해 이어진다. 망자에 관한 기이한 증언에 대비해 충분히 준비하라."
+    "en": "The light above the fortress is closer now. Yet those who have seen the dead upon these roads speak of things they cannot explain. Take stock of your companions and provisions before climbing farther toward the tower.",
+    "ko": "요새 위의 불빛은 이제 가까이 있다. 그러나 이 길에서 망자를 목격한 이들은 설명할 수 없는 일들을 이야기한다. 더 높은 곳의 봉화탑으로 향하기 전에 동료와 남은 물자를 살펴라."
    }
   ]
  ],
@@ -736,8 +736,8 @@ const LAST_BEACON={
   "ko": "길 위의 위협"
  },
  "dangers": {
-  "en": "Beasts, raiders, deserters and ghouls threaten travellers. Some newly risen Unbound may be confused or hostile, while others may be willing to help. Undeath itself is not new; its recent unusual manifestations are the mystery.",
-  "ko": "야수와 약탈자, 탈영병, 구울이 여행자를 위협한다. 최근 되살아난 언바운드 가운데 혼란으로 적대적인 이도, 협력할 수 있는 이도 있다. 언데드 자체가 새로운 것이 아니라 최근의 기이한 변화가 수수께끼다."
+  "en": "The roads are haunted by starving beasts, raiders, deserters and ghouls. Death has long been known to release such dangers upon the world, yet travellers speak of unfamiliar behaviour among the risen. Remember that the Unbound are not ghouls: a frightened newly risen soul may be hostile, while another may offer aid.",
+  "ko": "굶주린 야수와 약탈자, 탈영병, 구울이 길을 위협한다. 죽은 자가 다시 일어나는 일은 오래전부터 알려져 있었으나 여행자들은 망자의 낯선 행동을 이야기한다. 언바운드는 구울과 다르다는 사실을 기억하라. 최근 되살아나 두려움에 빠진 이가 적대적으로 행동할 수도 있지만 다른 이는 도움을 줄 수 있다."
  },
  "adviceTitle": {
   "en": "A guildmaster’s counsel",

@@ -1,4 +1,4 @@
-// Public Field Manual data.
+// Guildcraft Field Manual
 const PUBLIC_RACES={
  "orc": {
   "combat": {
