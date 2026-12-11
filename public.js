@@ -1,59 +1,5 @@
-/* Public handbook translations. No internal balance coefficients. */
-const PUBLIC_RACES = {
- "human": {
-  "combat": {
-   "en": "Determination",
-   "ko": "불굴의 의지"
-  },
-  "combatDesc": {
-   "en": "Gain skill charge once per battle when gravely wounded.",
-   "ko": "전투 중 체력이 크게 낮아지면 한 번 스킬 게이지를 얻는다."
-  },
-  "expedition": {
-   "en": "Diplomacy",
-   "ko": "외교술"
-  },
-  "expeditionDesc": {
-   "en": "Open extra recruitment and negotiation choices.",
-   "ko": "모집과 협상에서 추가 선택지를 발견한다."
-  }
- },
- "dwarf": {
-  "combat": {
-   "en": "Stoneblood",
-   "ko": "암석의 혈통"
-  },
-  "combatDesc": {
-   "en": "Resist physical damage, stuns and knockback.",
-   "ko": "물리 피해와 기절, 밀쳐내기에 저항한다."
-  },
-  "expedition": {
-   "en": "Master Artisan",
-   "ko": "장인의 손길"
-  },
-  "expeditionDesc": {
-   "en": "Reduce repair and construction costs when assigned at the guild.",
-   "ko": "거점에 배치되면 수리와 건설 비용을 줄인다."
-  }
- },
- "elf": {
-  "combat": {
-   "en": "Keen Senses",
-   "ko": "예리한 감각"
-  },
-  "combatDesc": {
-   "en": "Land critical strikes more often and recover from blindness sooner.",
-   "ko": "치명타 확률이 높고 실명에서 더 빨리 회복한다."
-  },
-  "expedition": {
-   "en": "Ancient Memory",
-   "ko": "고대의 기억"
-  },
-  "expeditionDesc": {
-   "en": "Discover hidden options in arcane ruins.",
-   "ko": "마법 유적의 숨겨진 선택지를 발견한다."
-  }
- },
+// Public Field Manual data.
+const PUBLIC_RACES={
  "orc": {
   "combat": {
    "en": "Unbroken Spirit",
@@ -70,24 +16,6 @@ const PUBLIC_RACES = {
   "expeditionDesc": {
    "en": "Lose less condition after battles.",
    "ko": "전투 이후 컨디션 감소량이 적다."
-  }
- },
- "halfling": {
-  "combat": {
-   "en": "Lightfoot",
-   "ko": "가벼운 발걸음"
-  },
-  "combatDesc": {
-   "en": "Move swiftly and evade attacks more often.",
-   "ko": "이동이 빠르고 공격을 더 잘 회피한다."
-  },
-  "expedition": {
-   "en": "Campcraft",
-   "ko": "야영술"
-  },
-  "expeditionDesc": {
-   "en": "Improve the company’s recovery at rest stops.",
-   "ko": "휴식 지점에서 원정대의 컨디션 회복을 돕는다."
   }
  },
  "gnome": {
@@ -126,24 +54,6 @@ const PUBLIC_RACES = {
    "ko": "원정에서 추가 고철을 발견할 수 있다."
   }
  },
- "troll": {
-  "combat": {
-   "en": "Ancient Regeneration",
-   "ko": "고대의 재생력"
-  },
-  "combatDesc": {
-   "en": "Recover health periodically; burning weakens regeneration.",
-   "ko": "주기적으로 체력을 회복하지만 연소 상태에서는 재생력이 약해진다."
-  },
-  "expedition": {
-   "en": "Herbal Lore",
-   "ko": "약초 지식"
-  },
-  "expeditionDesc": {
-   "en": "Find medicinal herbs in the wilderness.",
-   "ko": "야생에서 약초를 추가로 발견할 수 있다."
-  }
- },
  "lizardfolk": {
   "combat": {
    "en": "Scaled Hide",
@@ -161,27 +71,9 @@ const PUBLIC_RACES = {
    "en": "Unlock choices in marshes and ancient temples.",
    "ko": "습지와 고대 사원에서 추가 선택지를 발견한다."
   }
- },
- "unbound": {
-  "combat": {
-   "en": "Deathless Will",
-   "ko": "죽지 않는 의지"
-  },
-  "combatDesc": {
-   "en": "Immune to ordinary poison and disease, resistant to fear, but vulnerable to holy damage.",
-   "ko": "일반적인 독과 질병에 면역이고 공포에 강하지만 신성 피해에 취약하다."
-  },
-  "expedition": {
-   "en": "Tireless",
-   "ko": "불면의 육체"
-  },
-  "expeditionDesc": {
-   "en": "Tire more slowly, but recover less condition at rest.",
-   "ko": "피로가 천천히 쌓이지만 휴식 시 컨디션 회복도 적다."
-  }
  }
 };
-const PUBLIC_CLASSES = {
+const PUBLIC_CLASSES={
  "warrior": {
   "passive": {
    "en": "Battle Hardened",
@@ -867,7 +759,7 @@ const PUBLIC_CLASSES = {
   ]
  }
 };
-const PUBLIC_BUFFS = {
+const PUBLIC_BUFFS={
  "warrior": [
   {
    "name": {
@@ -1385,7 +1277,7 @@ const PUBLIC_BUFFS = {
   }
  ]
 };
-const PUBLIC_SYNERGIES = [
+const PUBLIC_SYNERGIES=[
  {
   "name": {
    "en": "Shatter",

@@ -1,91 +1,762 @@
-/* Each localized field is keyed by language code. Add a locale to LANGUAGES and translations here. */
-const LANGUAGES = {en:'English',ko:'한국어'};
-// Future locales: add a language above and an English-source-to-translation dictionary here.
-const EXTRA_TRANSLATIONS = {};
-const L = (en,ko)=>({en,ko});
-const UI={contents:L('CONTENTS','목차'),side:L('A guide for those who would raise a banner in a broken world.','부서진 세계에서 새로운 깃발을 세울 이들을 위한 안내서.'),footer:L('The Field Manual','모험가 안내서'),skip:L('Skip to content','본문으로 건너뛰기'),prev:L('Previous chapter','이전 장'),next:L('Next chapter','다음 장'),all:L('All classes','모든 클래스'),tank:L('Tank','탱커'),damage:L('Damage','딜러'),healer:L('Healer','힐러'),resource:L('Class resource','고유 자원'),culture:L('Culture & homeland','문화와 고향'),talent:L('Aptitudes','종족 적성'),tension:L('Historical tensions','역사적 갈등'),close:L('Close image','이미지 닫기'),open:L('Enlarge artwork','작품 확대'),language:L('Language','언어'),menu:L('Contents','목차'),artnote:L('Concept art, not final in-game footage.','컨셉아트이며 최종 인게임 화면이 아닙니다.')};
+// Public Field Manual data.
+const L=(en,ko)=>({en,ko});
+const LANGUAGES={
+ "en": "English",
+ "ko": "한국어"
+};
+const EXTRA_TRANSLATIONS={};
+const UI={
+ "contents": {
+  "en": "CONTENTS",
+  "ko": "목차"
+ },
+ "side": {
+  "en": "A guide for those who would raise a banner in a broken world.",
+  "ko": "부서진 세계에서 새로운 깃발을 세울 이들을 위한 안내서."
+ },
+ "footer": {
+  "en": "The Field Manual",
+  "ko": "모험가 안내서"
+ },
+ "skip": {
+  "en": "Skip to content",
+  "ko": "본문으로 건너뛰기"
+ },
+ "prev": {
+  "en": "Previous chapter",
+  "ko": "이전 장"
+ },
+ "next": {
+  "en": "Next chapter",
+  "ko": "다음 장"
+ },
+ "all": {
+  "en": "All classes",
+  "ko": "모든 클래스"
+ },
+ "tank": {
+  "en": "Tank",
+  "ko": "탱커"
+ },
+ "damage": {
+  "en": "Damage",
+  "ko": "딜러"
+ },
+ "healer": {
+  "en": "Healer",
+  "ko": "힐러"
+ },
+ "resource": {
+  "en": "Class resource",
+  "ko": "고유 자원"
+ },
+ "culture": {
+  "en": "Culture & homeland",
+  "ko": "문화와 고향"
+ },
+ "talent": {
+  "en": "Aptitudes",
+  "ko": "종족 적성"
+ },
+ "tension": {
+  "en": "Historical tensions",
+  "ko": "역사적 갈등"
+ },
+ "close": {
+  "en": "Close image",
+  "ko": "이미지 닫기"
+ },
+ "open": {
+  "en": "Enlarge artwork",
+  "ko": "작품 확대"
+ },
+ "language": {
+  "en": "Language",
+  "ko": "언어"
+ },
+ "menu": {
+  "en": "Contents",
+  "ko": "목차"
+ },
+ "artnote": {
+  "en": "Concept art, not final in-game footage.",
+  "ko": "컨셉아트이며 최종 인게임 화면이 아닙니다."
+ }
+};
 const CHAPTERS=[
-{id:'cover',n:'00',title:L('The Field Manual','모험가 안내서'),desc:L('A record of a world in ruins and the guilds that rise from it.','몰락한 세계와 그 잔해에서 일어서는 길드의 기록.')},
-{id:'history',n:'I',title:L('The Broken World','부서진 세계'),desc:L('The age of crowns, the last pilgrimage, and the catastrophe.','왕관의 시대, 마지막 순례, 그리고 대재앙.')},
-{id:'realms',n:'II',title:L('Realms & Allegiances','국가와 동맹'),desc:L('The banners, borders and grudges of the old world.','옛 세계의 깃발과 국경, 그리고 남겨진 원한.')},
-{id:'races',n:'III',title:L('The Peoples','세계의 종족'),desc:L('Ten peoples, their cultures, talents and ancient rivalries.','열 종족의 문화와 재능, 오래된 갈등.')},
-{id:'classes',n:'IV',title:L('The Calling of Heroes','영웅들의 소명'),desc:L('Twelve classes and the paths of tank, damage and healing.','열두 클래스와 방어·공격·치유의 전문화.')},
-{id:'guild',n:'V',title:L('The Age of Guilds','길드의 시대'),desc:L('Charters, companions, strongholds and the work of rebuilding.','길드 헌장, 동료, 거점과 재건의 여정.')},
-{id:'expeditions',n:'VI',title:L('Expeditions & Raids','원정과 레이드'),desc:L('Journey into the ruins, face their guardians, and return to the banner.','폐허를 탐험하고 수호자와 맞서며 깃발 아래로 돌아오는 여정.')},
-{id:'art',n:'VII',title:L('The Art Gallery','컨셉아트 화랑'),desc:L('Illustrations of the world and its adventurers.','세계와 모험가들을 담은 삽화.')}
+ {
+  "id": "cover",
+  "n": "00",
+  "title": {
+   "en": "The Field Manual",
+   "ko": "모험가 안내서"
+  },
+  "desc": {
+   "en": "A record of a world in ruins and the guilds that rise from it.",
+   "ko": "몰락한 세계와 그 잔해에서 일어서는 길드의 기록."
+  }
+ },
+ {
+  "id": "history",
+  "n": "I",
+  "title": {
+   "en": "The Broken World",
+   "ko": "부서진 세계"
+  },
+  "desc": {
+   "en": "The old world, its conflicts and the unfolding disaster.",
+   "ko": "옛 세계의 질서와 갈등, 그리고 진행 중인 대재앙."
+  }
+ },
+ {
+  "id": "races",
+  "n": "III",
+  "title": {
+   "en": "The Peoples",
+   "ko": "세계의 종족"
+  },
+  "desc": {
+   "en": "Ten peoples, their cultures, talents and ancient rivalries.",
+   "ko": "열 종족의 문화와 재능, 오래된 갈등."
+  }
+ },
+ {
+  "id": "classes",
+  "n": "IV",
+  "title": {
+   "en": "The Calling of Heroes",
+   "ko": "영웅들의 소명"
+  },
+  "desc": {
+   "en": "Twelve classes and the paths of tank, damage and healing.",
+   "ko": "열두 클래스와 방어·공격·치유의 전문화."
+  }
+ },
+ {
+  "id": "guild",
+  "n": "V",
+  "title": {
+   "en": "The Age of Guilds",
+   "ko": "길드의 시대"
+  },
+  "desc": {
+   "en": "Charters, companions, strongholds and the work of rebuilding.",
+   "ko": "길드 헌장, 동료, 거점과 재건의 여정."
+  }
+ },
+ {
+  "id": "expeditions",
+  "n": "VI",
+  "title": {
+   "en": "Expeditions & Raids",
+   "ko": "원정과 레이드"
+  },
+  "desc": {
+   "en": "Journey into the ruins, face their guardians, and return to the banner.",
+   "ko": "폐허를 탐험하고 수호자와 맞서며 깃발 아래로 돌아오는 여정."
+  }
+ },
+ {
+  "id": "art",
+  "n": "VII",
+  "title": {
+   "en": "The Art Gallery",
+   "ko": "컨셉아트 화랑"
+  },
+  "desc": {
+   "en": "Illustrations of the world and its adventurers.",
+   "ko": "세계와 모험가들을 담은 삽화."
+  }
+ },
+ {
+  "id": "figures",
+  "n": "V",
+  "title": {
+   "en": "People of Renown",
+   "ko": "주요 인물"
+  },
+  "desc": {
+   "en": "Names preserved in history, legend and literature.",
+   "ko": "역사와 전승, 문학에 이름을 남긴 인물들."
+  }
+ }
 ];
-const COVER={subtitle:L('A companion to the Age of Broken Crowns','부서진 왕관의 시대를 위한 안내서'),tag:L('HEROES FALL. GUILDS ENDURE.','영웅은 쓰러져도, 길드는 살아남는다.'),caption:L('PLATE I · UNDER THE CRIMSON SKY','도판 I · 붉은 하늘 아래'),intro:L('Once, the world belonged to kings. Now their roads are broken, their halls stand empty, and their banners have faded. In the ruins, those who have lost their homes gather beneath new banners. They call themselves guilds. This volume records the lands, peoples and disciplines that a guildmaster may encounter on the long road ahead.','한때 세상은 왕들의 것이었다. 이제 길은 끊어지고 왕의 전당은 텅 비었으며 깃발은 빛을 잃었다. 폐허 속에서 고향을 잃은 이들은 새로운 깃발 아래 모인다. 그들은 자신들을 길드라 부른다. 이 책은 길드장이 앞으로의 여정에서 마주할 땅과 종족, 그리고 영웅들의 기술을 기록한다.'),guide:L('This companion reveals background lore and concept artwork beyond what may appear in the game. Later chapters may contain story spoilers; significant revelations are marked separately.','이 안내서는 게임에서 직접 드러나지 않을 세계관과 컨셉아트를 소개합니다. 후반부에는 이야기 스포일러가 포함될 수 있으며, 주요 비밀은 별도로 표시합니다.'),browse:L('Within this volume','이 책에 담긴 이야기')};
+const COVER={
+ "subtitle": {
+  "en": "A companion to the Age of Broken Crowns",
+  "ko": "부서진 왕관의 시대를 위한 안내서"
+ },
+ "tag": {
+  "en": "HEROES FALL. GUILDS ENDURE.",
+  "ko": "영웅은 쓰러져도, 길드는 살아남는다."
+ },
+ "caption": {
+  "en": "PLATE I · UNDER THE CRIMSON SKY",
+  "ko": "도판 I · 붉은 하늘 아래"
+ },
+ "intro": {
+  "en": "The Catastrophe has only recently begun. Roads are cut, orders go unanswered, and refugees gather beneath improvised banners. You lead a guild formed not to save the world, but to survive it. This manual records the peoples, traditions and dangers awaiting your company.",
+  "ko": "대재앙은 발생한 지 얼마 되지 않았다. 길이 끊기고 명령은 응답을 잃었으며 피난민들이 급조된 깃발 아래 모인다. 당신은 세계를 구하기 위해서가 아니라 살아남기 위해 결성된 길드의 장이다. 이 안내서는 원정대가 마주할 종족과 전통, 위협을 기록한다."
+ },
+ "browse": {
+  "en": "Within this volume",
+  "ko": "이 책에 담긴 이야기"
+ }
+};
 const HISTORY=[
-[L('Before the Catastrophe','대재앙 이전'),L('The Age of Crowns','왕관의 시대'),L('Kingdoms, mountain holds, woodland cities and tribal confederacies maintained an uneasy order through trade, treaties and wars. Race and citizenship were never the same thing; some realms welcomed many peoples, while others fought their own kin.','왕국과 산악 요새, 숲의 도시와 부족 연맹은 교역과 조약, 전쟁 속에서 불안정한 질서를 유지했다. 종족과 국적은 동일한 개념이 아니었다. 여러 종족이 공존하는 국가도, 동족끼리 전쟁하는 국가도 있었다.')],
-[L('One year before the Catastrophe','대재앙 1년 전'),L('The Last Pilgrimage','마지막 순례'),L('A wanderer named Aeron Vale, weary of war, assembled companions from rival peoples. He sought the truth behind ancient legends of a time before division. His intention was peace; the expedition would instead awaken a terrible power.','전쟁에 지친 방랑자 아에론 발레는 서로 대립하던 종족의 동료를 모았다. 그는 분열 이전의 시대에 관한 고대 전설의 진실을 찾아 나섰다. 그의 목적은 평화였으나 원정은 끔찍한 힘을 깨우고 말았다.')],
-[L('Year 0','재앙력 0년'),L('The Sundering','장막의 파열'),L('A seal was broken. Ruins stirred, unnatural creatures emerged and strange voices reached the minds of the living. The origin of the catastrophe remains disputed among survivors.','봉인이 파괴되었다. 유적이 깨어났고 기괴한 존재들이 나타났으며 낯선 목소리가 산 자들의 정신에 스며들었다. 생존자들 사이에서는 아직 재앙의 기원을 두고 의견이 분분하다.')],
-[L('Years 1–9','재앙력 1~9년'),L('The Fall of Crowns','왕관의 몰락'),L('Ancient enemies briefly fought together. Yet corruption among rulers, ruined roads and supply lines, exhausted armies and renewed feuds broke the old order. Some crowns survived, but many no longer commanded a kingdom.','오랜 적들이 잠시 함께 싸웠다. 그러나 권력자의 타락과 도로·보급망의 파괴, 군대의 소모와 되살아난 원한이 옛 질서를 무너뜨렸다. 왕관을 지킨 이들도 있었지만 더 이상 왕국을 다스리지 못하는 경우가 많았다.')],
-[L('Year 15 · Present day','재앙력 15년 · 현재'),L('The Age of Guilds','길드의 시대'),L('Small independent companies succeeded where armies could not. Their charters bound survivors of different origins together. Guilds now shelter settlements, recover resources and venture into the places abandoned by kings.','작고 독립적인 모험가 집단은 대군이 실패한 곳에서 성과를 거두었다. 길드 헌장은 서로 다른 출신의 생존자를 묶었다. 이제 길드는 정착지를 보호하고 자원을 회수하며 왕들이 버린 장소로 향한다.')]
+ [
+  {
+   "en": "Before the Catastrophe",
+   "ko": "대재앙 이전"
+  },
+  {
+   "en": "The Age of Crowns",
+   "ko": "왕관의 시대"
+  },
+  {
+   "en": "Nations traded, fought and made alliances. Race and citizenship were never the same thing; many cultures shared roads, markets and knowledge.",
+   "ko": "국가들은 교역하고 전쟁을 벌이며 동맹을 맺었다. 종족과 국적은 같지 않았으며 여러 문화가 길과 시장, 지식을 공유했다."
+  }
+ ],
+ [
+  {
+   "en": "Before the Catastrophe",
+   "ko": "대재앙 이전"
+  },
+  {
+   "en": "An old war",
+   "ko": "오래된 전쟁"
+  },
+  {
+   "en": "Human, elven and dwarven forces joined against orc and goblin forces. Different peoples remember the war differently; its causes and outcome are not recorded here.",
+   "ko": "인간·엘프·드워프 세력은 연합하여 오크·고블린 세력과 싸운 적이 있다. 종족마다 그 전쟁에 대한 기억은 다르며 원인과 결과는 이곳에 기록하지 않는다."
+  }
+ ],
+ [
+  {
+   "en": "The recent past",
+   "ko": "얼마 전"
+  },
+  {
+   "en": "The Catastrophe",
+   "ko": "대재앙"
+  },
+  {
+   "en": "A terrible upheaval spread across the known lands. Armies resisted, roads failed and communications broke down. No survivor knows its full extent or true cause.",
+   "ko": "끔찍한 재앙이 알려진 땅으로 확산되었다. 군대가 맞섰지만 도로와 연락망은 무너졌다. 재앙의 전체 범위와 진짜 원인은 누구도 알지 못한다."
+  }
+ ],
+ [
+  {
+   "en": "The present",
+   "ko": "현재"
+  },
+  {
+   "en": "The Age of Guilds",
+   "ko": "길드의 시대"
+  },
+  {
+   "en": "The disaster is still unfolding. Survivors gather beneath improvised banners in search of shelter, supplies and comrades. No one knows which kingdoms still stand.",
+   "ko": "재앙은 아직 진행 중이다. 생존자들은 거처와 물자, 동료를 찾아 급조한 깃발 아래 모인다. 어떤 왕국이 아직 건재한지는 알 수 없다."
+  }
+ ]
 ];
-const REALMS=[
-[L('Kingdom of Arden','아르덴 왕국'),L('Human-led feudal kingdom','인간 중심의 봉건 왕국'),L('A realm of knightly houses and fortified river towns. Its expansion into the borderlands sowed generations of resentment.','기사 가문과 요새화된 강변 도시의 왕국. 국경 영토 확장은 여러 세대에 걸친 원한을 낳았다.'),L('Kar’Dun ally; Grey March adversary.','카르둔과 동맹, 회색황야와 적대.')],
-[L('Kar’Dun','카르둔 산악왕국'),L('Dwarven mountain holds','드워프 중심의 산악 왕국'),L('A network of mines, ancestral halls and forges bound by ancient contracts. Many underground cities are now sealed.','고대 계약으로 연결된 광산과 조상의 전당, 대장간. 수많은 지하 도시는 이제 봉쇄되었다.'),L('Arden trade; disputes with Elanorian scholars over ruins.','아르덴과 교역, 고대 유적을 두고 엘라노르와 분쟁.')],
-[L('Elanorian Covenant','엘라노르 연맹'),L('Elven city covenant','엘프 중심의 도시 연맹'),L('Ancient woodland cities preserve arcane knowledge and sacred groves. Their isolation was never absolute, but their patience with expansion was limited.','고대 삼림 도시는 비전 지식과 신성한 숲을 지켰다. 외부와 완전히 단절되지는 않았으나 타국의 확장에는 민감했다.'),L('Tensions with Arden and Kar’Dun; trade with the Free Cities.','아르덴·카르둔과 긴장, 자유도시와 교역.')],
-[L('Grey March Confederacy','회색황야 부족연맹'),L('Orc-led confederacy','오크 중심의 부족 연맹'),L('Clans bound by blood, oath and memory of lost ancestral land. Some seek restitution; others advocate a new peace.','혈연과 맹세, 잃어버린 조상의 땅에 대한 기억으로 연결된 부족들. 일부는 영토 회복을, 다른 이들은 새로운 평화를 추구한다.'),L('Long-standing border wars with Arden; ties with troll communities.','아르덴과 오랜 국경 전쟁, 트롤 공동체와 교류.')],
-[L('Free Cities','자유도시 동맹'),L('Multicultural merchant cities','다종족 상업 도시 연합'),L('Independent ports and crossroads that valued contracts over bloodlines. Their surviving settlements became the cradle of the guild charter.','혈통보다 계약을 중시한 독립 항구와 교역 도시. 살아남은 정착지가 길드 헌장의 발상지가 되었다.'),L('Commercial links across rival realms.','대립하던 여러 국가와 상업 관계.')]
-];
-const RACES=[
-['Human','인간',L('Heirs of fallen kingdoms','몰락한 왕국의 계승자'),L('Adaptable and ambitious, humans have built more diverse political institutions than any other people. Many now carry the memories of vanished homes.','적응력과 야망이 강하며 다양한 정치 체계를 건설해 왔다. 이제 많은 인간은 사라진 고향의 기억을 지닌다.'),L('Plains, river towns, diverse kingdoms','평원, 강변 도시, 다양한 왕국'),L('Adaptability, leadership, versatile training','적응력, 지도력, 다재다능함'),L('Border wars with the Grey March; old alliances with mountain holds.','회색황야와 국경 전쟁, 산악왕국과 오랜 동맹.')],
-['Dwarf','드워프',L('Children of stone','돌과 강철의 자손'),L('Their ancestral records preserve every oath, debt and act of craftsmanship. Refugee smiths and engineers are vital to rebuilding.','조상의 기록에는 맹세와 빚, 장인의 업적이 모두 남아 있다. 피난민 장인들은 재건의 중심이 된다.'),L('Mountain holds, ancestral halls','산악 요새, 조상의 전당'),L('Resilience, armor, craftsmanship','인내력, 방어구, 제작'),L('Old disputes over mines and ancient ruins.','광산 및 고대 유적을 둘러싼 오랜 분쟁.')],
-['Elf','엘프',L('Keepers of the old world','옛 세계의 수호자'),L('Long-lived custodians of magic and memory, many elves remember places that others know only as ruins.','마법과 기억을 지키는 장수 종족. 다른 이에게 폐허에 불과한 장소를 생생히 기억하는 이들이 많다.'),L('Woodland cities, arcane schools','삼림 도시, 마법 학파'),L('Precision, magical affinity, ancient knowledge','정밀함, 마법 적성, 고대 지식'),L('Territorial and scholarly disputes with expansionist realms.','팽창하는 국가들과 영토 및 학문 분쟁.')],
-['Orc','오크',L('The unbroken clans','꺾이지 않는 부족'),L('Clan oaths and the obligation to defend one’s people shape many orc traditions. Their histories include both resistance and trade.','부족의 맹세와 동족을 지킬 의무가 많은 오크 전통을 이룬다. 저항과 교역의 역사도 있다.'),L('Grasslands, border highlands','초원, 국경 고지'),L('Strength, endurance, martial resolve','힘, 지구력, 전투 의지'),L('Displacement from ancestral land under Arden’s expansion.','아르덴의 확장으로 조상 대대로 살던 땅을 잃음.')],
-['Halfling','하플링',L('Folk of the long roads','기나긴 길 위의 사람들'),L('Village networks once fed the trade routes. Their travelers and scouts now keep isolated communities connected.','마을 공동체는 한때 교역로를 먹여 살렸다. 이제 여행자와 정찰병은 고립된 공동체를 연결한다.'),L('Hills, farms, market towns','구릉지, 농촌, 시장 도시'),L('Evasion, resourcefulness, supplies','회피, 임기응변, 보급'),L('Forest clearance and farmland claims strained some elven relations.','삼림 개간과 농경지 분쟁으로 일부 엘프와 긴장.')],
-['Gnome','노움',L('Architects of wonder','경이로움의 설계자'),L('Driven by inquiry, gnomish scholars explore the border between matter and magic, often recovering knowledge from broken workshops.','탐구심을 가진 노움 학자들은 물질과 마법의 경계를 연구하며 무너진 공방에서 지식을 복원한다.'),L('Workshop towns, hill academies','공방 도시, 언덕의 학원'),L('Precision, invention, alchemy','정밀함, 발명, 연금술'),L('Competition over research and control of dangerous discoveries.','연구 경쟁과 위험한 발견의 통제 문제.')],
-['Goblin','고블린',L('Survivors of every age','모든 시대의 생존자'),L('Resourceful communities have carved out lives in places other peoples abandoned. The fall of old states also loosened some bonds of servitude.','다른 종족이 떠난 곳에서도 삶을 일구어 왔다. 옛 국가의 몰락은 일부 고블린을 오랜 예속에서 해방시키기도 했다.'),L('Ruins, independent trading settlements','폐허, 독립 교역 정착지'),L('Salvage, traps, swift hands','자원 회수, 함정, 민첩한 손'),L('Memories of exploitation and mine ownership disputes.','착취와 광산 소유권 분쟁의 기억.')],
-['Troll','트롤',L('Ancient wanderers','태고의 방랑자'),L('Diverse communities preserve tales of the world before written history. Their oral traditions may contain clues about the oldest seals.','다양한 공동체는 문자가 생기기 이전의 이야기를 전한다. 구전 전통에는 가장 오래된 봉인의 단서가 있을지도 모른다.'),L('Megaliths, forests, wetlands','거석 유적, 숲, 습지'),L('Regeneration, ritual knowledge, endurance','재생, 의식 지식, 지구력'),L('Outsiders have often feared their ancient rites.','외부인은 오랫동안 그들의 고대 의식을 두려워했다.')],
-['Lizardfolk','리자드포크',L('Guardians of ancient vows','고대 맹세의 수호자'),L('Reptilian peoples of southern river basins guard old structures whose purpose is not widely understood. Some now travel beyond their homelands.','남부 하천 유역의 파충류 종족은 용도가 널리 알려지지 않은 고대 구조물을 지킨다. 일부는 이제 고향을 떠나 여행한다.'),L('River basins, wetlands, stone sanctuaries','하천 유역, 습지, 석조 성소'),L('Natural armor, poison resistance, survival','자연 방어력, 독 저항, 생존'),L('Isolation and misunderstandings of their ritual obligations.','고립과 의식적 의무에 대한 오해.')],
-['Unbound','언바운드',L('The dead who remember','자신을 기억하는 죽은 자'),L('Rare reanimated individuals retain their memories and independence. Their former lives span many peoples; Unbound is a condition, not a single ancestry.','드물게 되살아난 존재가 기억과 독립적인 의지를 유지한다. 생전 출신은 다양하며 언바운드는 하나의 혈통보다 존재의 상태에 가깝다.'),L('Scattered refugees, former homelands','흩어진 피난민, 생전의 고향'),L('Resistance to poison and fear; vulnerable to holy damage','독·공포 저항, 신성 피해에 취약'),L('Survivors often fear the reanimated after the Catastrophe.','대재앙 이후 생존자들은 되살아난 자들을 두려워하기도 한다.')]
-];
-const S=(role,en,ko,de,dk)=>({role,name:L(en,ko),desc:L(de,dk)});
 const CLASSES=[
-['Warrior','전사',L('Resolve','투지'),L('Steel, discipline and battlefield experience.','강철과 규율, 전장의 경험.'),[S('tank','Bastion','철벽','Shield blocks, taunts and ally protection.','방패 방어, 도발, 아군 보호.'),S('damage','Weaponmaster','무기 달인','Counters and armor-breaking strikes.','반격과 방어구 파괴.'),S('damage','Berserker','광전사','Fierce attacks that grow under pressure.','위기 속에서 강해지는 공격.')]],
-['Paladin','성기사',L('Conviction','신념'),L('Sacred vows survive the fall of their temples.','신전이 무너져도 성스러운 맹세는 남는다.'),[S('tank','Warden','수호기사','Barriers and shared damage.','보호막과 피해 분담.'),S('damage','Inquisitor','심판관','Sacred strikes and removal of enemy boons.','신성 공격과 적 강화 효과 제거.'),S('healer','Lightkeeper','빛의 수호자','Focused healing and emergency protection.','집중 치유와 긴급 보호.')]],
-['Hunter','사냥꾼',L('Focus','집중'),L('Trackers and survivalists of the wilderness.','야생의 추적자이자 생존 전문가.'),[S('tank','Beastwarden','야수 수호자','A trained beast intercepts enemy attacks.','길들인 야수가 적의 공격을 받아낸다.'),S('damage','Marksman','명사수','Precision ranged attacks.','정밀 원거리 공격.'),S('damage','Trapper','함정술사','Traps, bleeding and control.','함정, 출혈 및 제어.')]],
-['Rogue','도적',L('Energy','기력'),L('Unseen hands wield unconventional methods.','보이지 않는 손은 비정규 전술을 활용한다.'),[S('damage','Assassin','암살자','Poison and sudden single-target damage.','독과 순간 단일 피해.'),S('damage','Duelist','결투가','Rapid strikes, evasion and counters.','연속 공격, 회피와 반격.'),S('damage','Saboteur','교란자','Interrupts and enemy vulnerabilities.','주문 차단과 적 약화.')]],
-['Mage','마법사',L('Mana','마나'),L('Scholars of the laws underlying magic.','마법을 이루는 법칙을 연구하는 학자.'),[S('damage','Pyromancer','화염술사','Combustion and area damage.','연소와 광역 피해.'),S('damage','Frostweaver','냉기술사','Ice and battlefield control.','냉기와 전장 제어.'),S('damage','Arcanist','비전술사','Mana mastery and amplified spells.','마나 운용과 주문 증폭.')]],
-['Priest','사제',L('Grace','은총'),L('Faith, spiritual care and sanctuary.','신앙과 영혼의 돌봄, 성역.'),[S('healer','Divine','신성','Area healing and cleansing.','광역 치유와 정화.'),S('healer','Sanctuary','성역','Protective wards and preventative healing.','보호막과 예방 치유.'),S('damage','Oracle','신탁자','Revelations and spiritual attacks.','계시와 정신 공격.')]],
-['Shaman','주술사',L('Attunement','정령력'),L('Mediators between spirits and the living.','정령과 산 자 사이를 중재한다.'),[S('tank','Earthbound','대지술사','Stone armor and formation protection.','암석 갑주와 진형 보호.'),S('damage','Stormcaller','폭풍술사','Lightning and elemental surges.','번개와 원소 폭발.'),S('healer','Spiritmender','영혼 치유사','Chain healing and cleansing.','연쇄 치유와 정화.')]],
-['Druid','드루이드',L('Vitality','생명력'),L('Guardians of growth, decay and renewal.','성장과 쇠퇴, 순환의 수호자.'),[S('tank','Wildguard','야생 수호자','Beast forms and self-healing.','야수 변신과 자가 회복.'),S('damage','Thorncaller','가시술사','Roots, venom and persistent damage.','속박, 독과 지속 피해.'),S('healer','Lifebinder','생명술사','Regrowth and healing over time.','재생과 지속 치유.')]],
-['Warlock','흑마법사',L('Tribute','대가'),L('Researchers of forbidden powers and binding pacts.','금지된 힘과 계약을 연구하는 자.'),[S('tank','Pactkeeper','계약술사','Bound entities share incoming damage.','계약한 존재를 통한 피해 분담.'),S('damage','Hexweaver','저주술사','Curses and lingering damage.','저주와 지속 피해.'),S('damage','Nethercaller','심연술사','Summons and dangerous burst spells.','소환과 위험한 폭발 주문.')]],
-['Bard','음유시인',L('Cadence','운율'),L('Traveling keepers of histories and song.','역사와 노래를 전하는 방랑자.'),[S('damage','Warsinger','전쟁가','Battle songs amplify allies’ offense.','전쟁가로 아군 공격 강화.'),S('healer','Hymnist','찬가술사','Restoration songs and morale.','회복의 노래와 사기 유지.'),S('damage','Spellblade','주문검사','Rhythmic swordplay and spellcraft.','운율을 활용한 검술과 마법.')]],
-['Monk','수도사',L('Breath','호흡'),L('Disciplined body and mind become weapons.','단련한 육체와 정신을 무기로 삼는다.'),[S('tank','Ironbody','철신','Staggered damage and evasion.','피해 분산과 회피.'),S('damage','Fistmaster','권법가','Rapid martial combinations.','빠른 연속 무술 공격.'),S('healer','Soulhand','영혼의 손','Healing through inner discipline.','내면의 힘을 활용한 치유.')]],
-['Artificer','기술자',L('Components','부품'),L('Craft, alchemy and devices rebuild civilization.','제작과 연금술, 장치로 문명을 재건한다.'),[S('tank','Ironwright','철갑기술자','Reinforced armor and mechanical barriers.','강화 갑주와 기계 방벽.'),S('damage','Bombardier','폭파술사','Area damage from devices.','장치에 의한 광역 피해.'),S('healer','Apothecary','약제사','Remedies and nonmagical first aid.','약품과 비마법적 응급처치.')]]
+ [
+  "Warrior",
+  "전사",
+  null,
+  {
+   "en": "Steel, discipline and battlefield experience.",
+   "ko": "강철과 규율, 전장의 경험."
+  },
+  []
+ ],
+ [
+  "Paladin",
+  "성기사",
+  null,
+  {
+   "en": "Sacred vows survive the fall of their temples.",
+   "ko": "신전이 무너져도 성스러운 맹세는 남는다."
+  },
+  []
+ ],
+ [
+  "Hunter",
+  "사냥꾼",
+  null,
+  {
+   "en": "Trackers and survivalists of the wilderness.",
+   "ko": "야생의 추적자이자 생존 전문가."
+  },
+  []
+ ],
+ [
+  "Rogue",
+  "도적",
+  null,
+  {
+   "en": "Unseen hands wield unconventional methods.",
+   "ko": "보이지 않는 손은 비정규 전술을 활용한다."
+  },
+  []
+ ],
+ [
+  "Mage",
+  "마법사",
+  null,
+  {
+   "en": "Scholars of the laws underlying magic.",
+   "ko": "마법을 이루는 법칙을 연구하는 학자."
+  },
+  []
+ ],
+ [
+  "Priest",
+  "사제",
+  null,
+  {
+   "en": "Faith, spiritual care and sanctuary.",
+   "ko": "신앙과 영혼의 돌봄, 성역."
+  },
+  []
+ ],
+ [
+  "Shaman",
+  "주술사",
+  null,
+  {
+   "en": "Mediators between spirits and the living.",
+   "ko": "정령과 산 자 사이를 중재한다."
+  },
+  []
+ ],
+ [
+  "Druid",
+  "드루이드",
+  null,
+  {
+   "en": "Guardians of growth, decay and renewal.",
+   "ko": "성장과 쇠퇴, 순환의 수호자."
+  },
+  []
+ ],
+ [
+  "Warlock",
+  "흑마법사",
+  null,
+  {
+   "en": "Researchers of forbidden powers and binding pacts.",
+   "ko": "금지된 힘과 계약을 연구하는 자."
+  },
+  []
+ ],
+ [
+  "Bard",
+  "음유시인",
+  null,
+  {
+   "en": "Traveling keepers of histories and song.",
+   "ko": "역사와 노래를 전하는 방랑자."
+  },
+  []
+ ],
+ [
+  "Monk",
+  "수도사",
+  null,
+  {
+   "en": "Disciplined body and mind become weapons.",
+   "ko": "단련한 육체와 정신을 무기로 삼는다."
+  },
+  []
+ ],
+ [
+  "Artificer",
+  "기술자",
+  null,
+  {
+   "en": "Craft, alchemy and devices rebuild civilization.",
+   "ko": "제작과 연금술, 장치로 문명을 재건한다."
+  },
+  []
+ ]
 ];
-const GUILD={intro:L('When states ceased to defend their people, independent guilds took up the work. The guildmaster’s task is not merely to win battles, but to build an institution that survives them.','국가가 백성을 지키지 못하자 독립 길드들이 그 일을 맡았다. 길드장의 임무는 전투에서 승리하는 것뿐 아니라 전투 이후에도 살아남는 조직을 만드는 것이다.'),charter:L('Beneath the banner, lay down the crown. Betray neither companion nor contract. Remember those who fall, and guard the tomorrow of those who remain.','깃발 아래에서는 왕관을 내려놓는다. 동료와 계약을 저버리지 않는다. 쓰러진 자를 기억하고 살아남은 자의 내일을 지킨다.'),buildings:[['Guild Hall','길드 회관','Recruitment, administration and expansion.','모집과 운영, 거점 확장.'],['Tavern','선술집','New companions, rumors and morale.','새로운 동료와 소문, 사기 관리.'],['Forge','대장간','Equipment crafting and upgrades.','장비 제작 및 강화.'],['Training Grounds','훈련소','Practice and character development.','훈련과 캐릭터 성장.'],['Infirmary','치유소','Treatment and recovery.','치료와 회복.'],['Archive & Workshop','기록관과 공방','Knowledge, research and construction.','지식과 연구, 건설.']],relationships:L('Old allegiances influence dialogue and party composition. An Arden veteran may distrust a Grey March warrior, but a Free Cities upbringing or shared battles can change that relationship. Race is not destiny; individual experience matters.','옛 소속은 대화와 파티 구성에 영향을 준다. 아르덴의 참전 용사는 회색황야 전사를 불신할 수 있지만, 자유도시에서의 성장 경험이나 공동 전투를 통해 관계가 달라질 수 있다. 종족이 운명을 결정하지 않으며 개인의 경험이 중요하다.')};
-const EXP={intro:L('A guild sends a party of up to ten into branching expeditions. Along the way, encounters and resources shape the journey. At critical points, consecutive raid bosses test the party. A cleared raid opens the next session; a party wipe returns the player to the guild base, where recovered resources can support construction and operations.','길드는 최대 10명의 파티를 분기형 원정에 파견한다. 전투와 자원이 여정을 변화시키며 일정 지점에서는 연속 레이드 보스들이 파티를 시험한다. 레이드 클리어 후 다음 세션으로 진입하고 전멸하면 길드 거점으로 돌아와 수집한 자원으로 건설과 운영을 진행한다.'),steps:[['Prepare','준비','Recruit and specialize your company.','길드원을 모집하고 전문화를 선택한다.'],['Explore','탐험','Choose paths, encounter enemies and discover resources.','경로를 선택하고 적과 자원을 발견한다.'],['Raid','레이드','Face a sequence of bosses.','연속적인 보스전에 도전한다.'],['Rebuild','재건','Return after defeat and invest recovered resources.','패배 후 귀환하여 회수한 자원에 투자한다.']],regions:[['Abandoned Borderlands','버려진 국경지대','Fortresses abandoned by rival kingdoms.','대립하던 왕국들이 버린 요새.'],['Silent Woods','침묵의 숲','Corrupted sanctuaries and ancient guardians.','타락한 성소와 고대 수호자.'],['Forgotten Deep','잊혀진 심층왕국','Sealed halls beneath the mountains.','산맥 아래 봉쇄된 전당.'],['Grave of Crowns','왕관의 무덤','A fallen capital still ruled by its past.','과거가 여전히 지배하는 몰락한 수도.']]};
-const ART=[['raid.webp',L('Under the Crimson Sky','붉은 하늘 아래'),L('Key art · a company faces an otherworldly adversary.','키아트 · 이계의 적과 맞서는 모험가들.'),true],['banner.webp',L('The Worn Banner','낡은 깃발'),L('Wordmark and banner identity study.','워드마크와 깃발 디자인 연구.'),true],['concept-1.webp',L('Steel and Light','강철과 빛'),L('Warrior and priest · character concept.','전사와 사제 · 캐릭터 컨셉.'),false],['concept-2.webp',L('The Last Archer','최후의 궁수'),L('Ranged adventurer · character concept.','원거리 모험가 · 캐릭터 컨셉.'),false],['concept-3.webp',L('Strength of the Clans','부족의 힘'),L('Dwarf and orc fighters · character concept.','드워프와 오크 전사 · 캐릭터 컨셉.'),false],['concept-4.webp',L('Forbidden Arts','금지된 기술'),L('Magic and shadow · character concept.','마법과 그림자 · 캐릭터 컨셉.'),false]];
-const HEADINGS={realms:L('The old allegiances','옛 동맹 관계'),history:L('A chronicle of the Catastrophe','대재앙의 연대기'),races:L('Peoples beneath the banner','깃발 아래의 종족'),classes:L('Disciplines of war and wonder','전투와 기적의 기술'),guild:L('Raise a new banner','새로운 깃발을 세우다'),expeditions:L('Beyond the safety of the walls','성벽 너머의 여정'),art:L('Plates from the artist’s folio','화가의 기록에 담긴 도판')};
-
-// Public expedition guide; no hidden story outcomes or implementation data.
+const GUILD={
+ "intro": {
+  "en": "As old institutions lose their ability to protect people, survivors form independent guilds. The guildmaster’s first task is to keep companions alive and build a place to return to.",
+  "ko": "기존 조직이 사람들을 지키지 못하자 생존자들이 독립 길드를 결성한다. 길드장의 첫 임무는 동료를 살리고 돌아올 거점을 마련하는 것이다."
+ },
+ "charter": {
+  "en": "Beneath the banner, lay down the crown. Betray neither companion nor contract. Remember those who fall, and guard the tomorrow of those who remain.",
+  "ko": "깃발 아래에서는 왕관을 내려놓는다. 동료와 계약을 저버리지 않는다. 쓰러진 자를 기억하고 살아남은 자의 내일을 지킨다."
+ },
+ "buildings": [
+  [
+   "Guild Hall",
+   "길드 회관",
+   "Recruitment, administration and expansion.",
+   "모집과 운영, 거점 확장."
+  ],
+  [
+   "Tavern",
+   "선술집",
+   "New companions, rumors and morale.",
+   "새로운 동료와 소문, 사기 관리."
+  ],
+  [
+   "Forge",
+   "대장간",
+   "Equipment crafting and upgrades.",
+   "장비 제작 및 강화."
+  ],
+  [
+   "Training Grounds",
+   "훈련소",
+   "Practice and character development.",
+   "훈련과 캐릭터 성장."
+  ],
+  [
+   "Infirmary",
+   "치유소",
+   "Treatment and recovery.",
+   "치료와 회복."
+  ],
+  [
+   "Archive & Workshop",
+   "기록관과 공방",
+   "Knowledge, research and construction.",
+   "지식과 연구, 건설."
+  ]
+ ],
+ "relationships": {
+  "en": "Old allegiances influence dialogue and party composition. An Arden veteran may distrust a Grey March warrior, but a Free Cities upbringing or shared battles can change that relationship. Race is not destiny; individual experience matters.",
+  "ko": "옛 소속은 대화와 파티 구성에 영향을 준다. 아르덴의 참전 용사는 회색황야 전사를 불신할 수 있지만, 자유도시에서의 성장 경험이나 공동 전투를 통해 관계가 달라질 수 있다. 종족이 운명을 결정하지 않으며 개인의 경험이 중요하다."
+ }
+};
+const EXP={
+ "intro": {
+  "en": "A guild sends a party of up to ten into branching expeditions. Along the way, encounters and resources shape the journey. At critical points, consecutive raid bosses test the party. A cleared raid opens the next session; a party wipe returns the player to the guild base, where recovered resources can support construction and operations.",
+  "ko": "길드는 최대 10명의 파티를 분기형 원정에 파견한다. 전투와 자원이 여정을 변화시키며 일정 지점에서는 연속 레이드 보스들이 파티를 시험한다. 레이드 클리어 후 다음 세션으로 진입하고 전멸하면 길드 거점으로 돌아와 수집한 자원으로 건설과 운영을 진행한다."
+ },
+ "steps": [
+  [
+   "Prepare",
+   "준비",
+   "Recruit and specialize your company.",
+   "길드원을 모집하고 전문화를 선택한다."
+  ],
+  [
+   "Explore",
+   "탐험",
+   "Choose paths, encounter enemies and discover resources.",
+   "경로를 선택하고 적과 자원을 발견한다."
+  ],
+  [
+   "Raid",
+   "레이드",
+   "Face a sequence of bosses.",
+   "연속적인 보스전에 도전한다."
+  ],
+  [
+   "Rebuild",
+   "재건",
+   "Return after defeat and invest recovered resources.",
+   "패배 후 귀환하여 회수한 자원에 투자한다."
+  ]
+ ],
+ "regions": []
+};
+const ART=[
+ [
+  "raid.webp",
+  {
+   "en": "Under the Crimson Sky",
+   "ko": "붉은 하늘 아래"
+  },
+  {
+   "en": "Early key art · a company faces an otherworldly adversary.",
+   "ko": "초기 키아트 · 이계의 적과 맞서는 모험가들."
+  },
+  true
+ ],
+ [
+  "header-logo.webp",
+  {
+   "en": "Blood & Banners",
+   "ko": "블러드 앤 배너스"
+  },
+  {
+   "en": "Official title emblem.",
+   "ko": "공식 타이틀 로고."
+  },
+  true
+ ],
+ [
+  "concept-1.webp",
+  {
+   "en": "Steel and Light",
+   "ko": "강철과 빛"
+  },
+  {
+   "en": "Warrior and priest · character concept.",
+   "ko": "전사와 사제 · 캐릭터 컨셉."
+  },
+  false
+ ],
+ [
+  "concept-2.webp",
+  {
+   "en": "The Last Archer",
+   "ko": "최후의 궁수"
+  },
+  {
+   "en": "Ranged adventurer · character concept.",
+   "ko": "원거리 모험가 · 캐릭터 컨셉."
+  },
+  false
+ ],
+ [
+  "concept-3.webp",
+  {
+   "en": "Strength of the Clans",
+   "ko": "부족의 힘"
+  },
+  {
+   "en": "Dwarf and orc fighters · character concept.",
+   "ko": "드워프와 오크 전사 · 캐릭터 컨셉."
+  },
+  false
+ ],
+ [
+  "concept-4.webp",
+  {
+   "en": "Forbidden Arts",
+   "ko": "금지된 기술"
+  },
+  {
+   "en": "Magic and shadow · character concept.",
+   "ko": "마법과 그림자 · 캐릭터 컨셉."
+  },
+  false
+ ],
+ [
+  "races/human.webp",
+  {
+   "en": "Human",
+   "ko": "인간"
+  },
+  {
+   "en": "Race illustration · representative adventurer, not a named historical figure.",
+   "ko": "종족 삽화 · 특정 역사적 인물이 아닌 종족 대표 이미지."
+  },
+  false
+ ],
+ [
+  "races/troll.webp",
+  {
+   "en": "Troll",
+   "ko": "트롤"
+  },
+  {
+   "en": "Race illustration · representative adventurer, not a named historical figure.",
+   "ko": "종족 삽화 · 특정 역사적 인물이 아닌 종족 대표 이미지."
+  },
+  false
+ ],
+ [
+  "races/elf.webp",
+  {
+   "en": "Elf",
+   "ko": "엘프"
+  },
+  {
+   "en": "Race illustration · representative adventurer, not a named historical figure.",
+   "ko": "종족 삽화 · 특정 역사적 인물이 아닌 종족 대표 이미지."
+  },
+  false
+ ],
+ [
+  "races/dwarf.webp",
+  {
+   "en": "Dwarf",
+   "ko": "드워프"
+  },
+  {
+   "en": "Race illustration · representative adventurer, not a named historical figure.",
+   "ko": "종족 삽화 · 특정 역사적 인물이 아닌 종족 대표 이미지."
+  },
+  false
+ ],
+ [
+  "races/furkin.webp",
+  {
+   "en": "Furkin",
+   "ko": "퍼킨"
+  },
+  {
+   "en": "Race illustration · representative adventurer, not a named historical figure.",
+   "ko": "종족 삽화 · 특정 역사적 인물이 아닌 종족 대표 이미지."
+  },
+  false
+ ],
+ [
+  "races/unbound.webp",
+  {
+   "en": "The Unbound",
+   "ko": "언바운드"
+  },
+  {
+   "en": "Race illustration · representative adventurer, not a named historical figure.",
+   "ko": "종족 삽화 · 특정 역사적 인물이 아닌 종족 대표 이미지."
+  },
+  false
+ ]
+];
+const HEADINGS={
+ "realms": {
+  "en": "The old allegiances",
+  "ko": "옛 동맹 관계"
+ },
+ "history": {
+  "en": "A chronicle of the Catastrophe",
+  "ko": "대재앙의 연대기"
+ },
+ "races": {
+  "en": "Peoples beneath the banner",
+  "ko": "깃발 아래의 종족"
+ },
+ "classes": {
+  "en": "Disciplines of war and wonder",
+  "ko": "전투와 기적의 기술"
+ },
+ "guild": {
+  "en": "Raise a new banner",
+  "ko": "새로운 깃발을 세우다"
+ },
+ "expeditions": {
+  "en": "Beyond the safety of the walls",
+  "ko": "성벽 너머의 여정"
+ },
+ "art": {
+  "en": "Plates from the artist’s folio",
+  "ko": "화가의 기록에 담긴 도판"
+ }
+};
 const LAST_BEACON={
-  kicker:L('DUNGEON I · TIER I','첫 번째 던전 · 티어 1'),
-  title:L('The Last Beacon','꺼지지 않는 봉화'),
-  region:L('Abandoned Borderlands · Northern Outpost','버려진 국경지대 · 북쪽 초소'),
-  story:[L('The Catastrophe is not over. Once, a northern outpost marked the boundary between rival kingdoms. When the old order collapsed, the soldiers there opened their gates to refugees from both sides. Its beacon guided survivors along a road that was no longer safe.','대재앙은 아직 끝나지 않았다. 북쪽의 한 국경 초소는 한때 적대하던 두 나라의 영토를 구분하던 곳이었다. 옛 질서가 무너진 뒤 초소는 양측의 피난민을 받아들였고, 봉화는 위험해진 길 위에서 생존자들에게 안전한 방향을 알려 주었다.'),L('Three days ago, all contact with the outpost ceased. The last supply convoy never returned. Yet the beacon still burns, even in the rain. A newly formed guild sets out to learn what happened.','사흘 전, 초소와의 모든 연락이 끊겼다. 마지막 보급대도 돌아오지 않았다. 그런데 봉화만은 비가 내려도 여전히 타오르고 있다. 새로 결성된 길드가 그곳에서 무슨 일이 벌어졌는지 알아내기 위해 첫 원정에 나선다.')],
-  contractTitle:L('The expedition commission','원정 의뢰서'),
-  contract:L('“Find the living. Recover what you can, and discover why that fire will not go out.”','“살아 있는 자들을 찾아라. 회수할 수 있는 것을 회수하고, 그 불이 왜 꺼지지 않는지 밝혀라.”'),
-  objectiveTitle:L('Your mission','원정 목표'),
-  objective:L('Investigate the silent outpost, search for survivors, recover supplies and uncover the mystery of the burning beacon.','침묵에 빠진 초소를 조사하고, 생존자를 수색하며, 물자를 회수하고 꺼지지 않는 봉화의 수수께끼를 밝혀라.'),
-  partyTitle:L('Recommended company','권장 원정대'),
-  party:L('Five adventurers: one tank, three damage dealers and one healer. Bring a balanced company, not a particular class.','모험가 5명: 탱커 1명, 딜러 3명, 힐러 1명. 특정 클래스보다 균형 잡힌 원정대를 준비하라.'),
-  fieldTitle:L('A guide to the borderlands','국경지대 탐험 안내'),
-  fieldIntro:L('Beyond the abandoned checkpoint, the road divides. Weigh the dangers ahead against the needs of your companions.','버려진 검문소 너머에서 길이 갈라진다. 앞에 놓인 위험과 동료들의 상태를 살펴 경로를 선택하라.'),
-  locations:[
-    [L('Ruined Barracks','무너진 병영'),L('The remains of the old garrison. Be prepared for hostile encounters among the ruins.','옛 수비대가 주둔하던 곳의 잔해. 폐허 속에서 적과 마주칠 수 있다.')],
-    [L('Refugee Camp','피난민 야영지'),L('Search the abandoned tents for signs of those who sought refuge here.','버려진 천막 사이에서 이곳으로 피신했던 사람들의 흔적을 찾아보라.')],
-    [L('Armory','무기고'),L('A dangerous detour for companies willing to face a stronger foe.','더 강력한 적에게 도전하려는 원정대를 위한 위험한 우회로.')],
-    [L('Supply Depot & Sealed Quarters','보급 창고와 폐쇄된 막사'),L('Seek rest at the depot or explore the sealed quarters for useful equipment.','보급 창고에서 휴식을 취하거나 폐쇄된 막사를 탐색해 쓸 만한 장비를 찾아보라.')],
-    [L('Beacon Tower','봉화탑'),L('All roads lead toward the tower and its mysterious flame. Prepare before ascending.','모든 길은 수수께끼의 불꽃이 타오르는 봉화탑으로 향한다. 오르기 전에 충분히 준비하라.')]],
-  dangersTitle:L('Threats along the road','길 위의 위협'),
-  dangers:L('Blighted hounds and fallen soldiers haunt the outpost. Expect fast melee foes, ranged threats and defenders that are difficult to bring down.','변질된 들개와 쓰러진 병사들이 초소를 배회한다. 빠른 근접 적과 원거리 위협, 쉽게 쓰러지지 않는 방어형 적에 대비하라.'),
-  adviceTitle:L('A guildmaster’s counsel','길드장을 위한 조언'),
-  advice:L('Read scouting reports before battle. Protect the rear line, keep your healer safe and choose between dangerous encounters, rest and exploration according to your company’s condition.','전투에 앞서 정찰 보고서를 살펴라. 후열과 힐러를 보호하고, 원정대의 컨디션에 따라 위험한 전투와 휴식, 탐색 사이에서 선택하라.'),
-  rewardsTitle:L('Spoils of the expedition','원정의 전리품'),
-  rewards:L('The outpost holds equipment suited to a newly formed guild, including weapons, armor and useful trinkets. Common and green-quality equipment can help prepare your adventurers for later expeditions.','초소에서는 새로 결성된 길드에 어울리는 무기와 방어구, 장신구를 찾아볼 수 있다. 일반 및 녹색 등급 장비를 갖추어 이후 원정에 대비하라.'),
-  closing:L('The beacon still burns. Who will answer its call?','봉화는 아직 타오른다. 누가 그 부름에 응답할 것인가?')
+ "kicker": {
+  "en": "DUNGEON I · TIER I",
+  "ko": "첫 번째 던전 · 티어 1"
+ },
+ "title": {
+  "en": "The Last Beacon",
+  "ko": "꺼지지 않는 봉화"
+ },
+ "region": {
+  "en": "Abandoned Borderlands · Northern Fortress",
+  "ko": "버려진 국경지대 · 북쪽 국경 요새"
+ },
+ "story": [
+  {
+   "en": "A beacon still burns at a fortress in the north. Survivors hope that soldiers, food, weapons or shelter remain there, but communications are unreliable and the roads are unsafe.",
+   "ko": "북쪽 국경 요새의 봉화가 여전히 타오른다. 생존자들은 군대와 식량, 무기, 쉼터가 남아 있기를 바라지만 연락은 제대로 닿지 않고 길의 안전도 보장되지 않는다."
+  },
+  {
+   "en": "A newly formed guild sets out in search of somewhere safe. It is not a quest to save the world, but a struggle to survive.",
+   "ko": "새롭게 결성된 길드는 안전한 장소를 찾아 떠난다. 세계를 구하기 위한 여정이 아니라 살아남기 위한 첫 원정이다."
+  }
+ ],
+ "contractTitle": {
+  "en": "Before departure",
+  "ko": "출정에 앞서"
+ },
+ "contract": {
+  "en": "A light still burns in the north. No one knows who remains there, or whether the road is safe. But if we stay here much longer, there may be nothing left for us. Gather your weapons. Whatever still holds an edge will do.",
+  "ko": "북쪽에 아직 불빛이 보인다. 그곳에 누가 남아 있는지, 길이 안전한지는 아무도 모른다. 하지만 여기서 더 기다린다면 우리에게 남는 것도 없을 것이다. 무기를 챙겨라. 아직 날이 서 있는 것이라면 무엇이든 좋다."
+ },
+ "objectiveTitle": {
+  "en": "Your mission",
+  "ko": "원정 목표"
+ },
+ "objective": {
+  "en": "Find shelter, aid survivors, recover useful equipment and investigate the northern fortress.",
+  "ko": "안전한 거처를 찾고 생존자를 도우며 쓸 만한 장비를 회수하고 북쪽 요새를 조사하라."
+ },
+ "partyTitle": {
+  "en": "Recommended company",
+  "ko": "권장 원정대"
+ },
+ "party": {
+  "en": "A balanced company of five is a good starting point; up to ten adventurers can embark. A tank, three damage dealers and a healer are one possible formation.",
+  "ko": "균형 잡힌 5인 원정대가 출발점으로 적합하며 최대 10명까지 출정할 수 있다. 탱커 1명, 딜러 3명, 힐러 1명은 편성 예시이다."
+ },
+ "fieldTitle": {
+  "en": "Three acts of the journey",
+  "ko": "세 막의 여정"
+ },
+ "fieldIntro": {
+  "en": "The road leads from the borderlands through the garrison and toward the flame. Choose risks, rest and exploration with care.",
+  "ko": "국경지대에서 수비대를 지나 봉화로 향하는 여정. 위험과 휴식, 탐색 사이에서 신중하게 선택하라."
+ },
+ "locations": [
+  [
+   {
+    "en": "Act I · The Forsaken Borderlands",
+    "ko": "제1막 · 버려진 국경지대"
+   },
+   {
+    "en": "Hungry beasts, raiders and displaced survivors line the roads. Look for traces of those who travelled before you.",
+    "ko": "굶주린 야수와 약탈자, 피난민이 길 위에 있다. 먼저 떠난 이들의 흔적을 찾아보라."
+   }
+  ],
+  [
+   {
+    "en": "Act II · The Silent Garrison",
+    "ko": "제2막 · 침묵하는 수비대"
+   },
+   {
+    "en": "Explore the fortress defenses and barracks, and seek survivors and supplies among the abandoned military facilities.",
+    "ko": "요새의 방어시설과 병영을 지나 버려진 군사 시설에서 생존자와 물자를 찾아라."
+   }
+  ],
+  [
+   {
+    "en": "Act III · The Undying Flame",
+    "ko": "제3막 · 꺼지지 않는 불꽃"
+   },
+   {
+    "en": "The journey climbs toward the beacon. Strange reports of the dead make careful preparation essential.",
+    "ko": "여정은 봉화탑을 향해 이어진다. 망자에 관한 기이한 증언에 대비해 충분히 준비하라."
+   }
+  ]
+ ],
+ "dangersTitle": {
+  "en": "Threats along the road",
+  "ko": "길 위의 위협"
+ },
+ "dangers": {
+  "en": "Beasts, raiders, deserters and ghouls threaten travellers. Some newly risen Unbound may be confused or hostile, while others may be willing to help. Undeath itself is not new; its recent unusual manifestations are the mystery.",
+  "ko": "야수와 약탈자, 탈영병, 구울이 여행자를 위협한다. 최근 되살아난 언바운드 가운데 혼란으로 적대적인 이도, 협력할 수 있는 이도 있다. 언데드 자체가 새로운 것이 아니라 최근의 기이한 변화가 수수께끼다."
+ },
+ "adviceTitle": {
+  "en": "A guildmaster’s counsel",
+  "ko": "길드장을 위한 조언"
+ },
+ "advice": {
+  "en": "Read scouting reports, protect the rear line and consider condition before choosing a dangerous route. You may encounter survivors who could become new companions.",
+  "ko": "정찰 보고서를 읽고 후열을 보호하며 위험한 경로를 선택하기 전 컨디션을 살펴라. 새로운 동료가 될 수 있는 생존자를 만날 수도 있다."
+ },
+ "rewardsTitle": {
+  "en": "Spoils of the expedition",
+  "ko": "원정의 전리품"
+ },
+ "rewards": {
+  "en": "Recover weapons, armor and trinkets of Common and Uncommon quality to help the guild survive the next expedition.",
+  "ko": "일반(흰색) 및 고급(녹색) 등급의 무기와 방어구, 장신구를 회수해 다음 원정에 대비하라."
+ },
+ "closing": {
+  "en": "The light still burns in the north.",
+  "ko": "북쪽에 아직 불빛이 보인다."
+ }
 };
