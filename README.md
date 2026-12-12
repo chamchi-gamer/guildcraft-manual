@@ -10,3 +10,6 @@ World, Factions, Races, Classes, Notable Figures, Concept Art. Existing #expedit
 
 ## v0.9
 Bilingual in-world chronicle rewrite; expanded race, figure, class and faction narratives. Mechanics and original artwork are preserved. Furkin recruitment remains provisional. Names and details derived from earlier proposed lore are retained as attributed traditions rather than newly confirmed canon. No private design documents are included.
+
+## v0.10
+Class codex updated from the twelve individual class designs dated December 11–12, 2026. Each class contains a chronicle-style history, associated traditions, passive/support effects, three signature skills and available talent comparisons. Numerical values are design references and may change, not verified live-game values. Warrior's unspecified coefficients and talent details are not invented. Ranger is the English game-facing name; #class-hunter and #class-ranger both work. The old generic class buff and synergy catalogue is replaced by the latest class-specific effects and conditional interactions. The original six main chapters, artwork, bilingual navigation and recruitment matrix are retained. The lore Bible and internal design sources are not included in the published archive.

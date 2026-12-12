@@ -305,8 +305,8 @@ const FACTION_CODEX=[
    "ko": "폐허 속에서도 새벽은 오리라."
   },
   "history": {
-   "en": "As the old authorities faltered, paladins and priests began to gather beneath the sign of a sword and rising sun. The wounded and displaced sought their aid, regardless of former borders. Yet not all who wear the emblem agree on the meaning of purification or whom it should protect.",
-   "ko": "옛 권력이 흔들리자 성기사와 사제들이 떠오르는 태양과 검의 문장 아래 모이기 시작했다. 부상자와 피난민은 옛 국경에 관계없이 그들의 도움을 찾았다. 그러나 정화의 의미와 누구를 지켜야 하는지에 대해서는 같은 문장을 단 이들 사이에서도 의견이 일치하지 않는다."
+   "en": "As the old authorities faltered, paladins and priests began to gather beneath the sign of a sword and rising sun. The wounded and displaced sought their aid, regardless of former borders. Sworn paladins retained their royal allegiance while working alongside other knights and priests. Yet not all who wear the emblem agree on the meaning of purification or whom it should protect.",
+   "ko": "옛 권력이 흔들리자 성기사와 사제들이 떠오르는 태양과 검의 문장 아래 모이기 시작했다. 부상자와 피난민은 옛 국경에 관계없이 그들의 도움을 찾았다. 성기사들은 왕국에 대한 소속과 맹세를 유지한 채 다른 기사와 사제들과 협력했다. 그러나 정화의 의미와 누구를 지켜야 하는지에 대해서는 같은 문장을 단 이들 사이에서도 의견이 일치하지 않는다."
   },
   "present": {
    "en": "Survivors may seek relief under this banner; some hardliners distrust the Unbound and warlocks.",
